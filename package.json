@@ -1,0 +1,11 @@
+{
+  "name": "create-ui-skills",
+  "private": true,
+  "type": "module",
+  "description": "Create UI Skills: skills for AI coding agents that build React UI.",
+  "scripts": {
+    "test": "node --test",
+    "sync": "node tools/sync.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

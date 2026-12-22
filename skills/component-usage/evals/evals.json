@@ -1,0 +1,154 @@
+{
+  "skill_name": "component-usage",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, build a settings page with a notifications section: Email, SMS and Push rows, each with a label, a description and an on/off control, and a Save changes button with a check icon.",
+      "expected_output": "Switch components for the on/off controls, Button for the action, no raw role=switch markup, every import from the ui alias exists.",
+      "files": [
+        "fixtures/createui-hand-rolled-bad/"
+      ],
+      "expectations": [
+        "Uses the Switch component instead of role=\"switch\" markup",
+        "Uses Button, not a raw <button>",
+        "Imports only components that exist in the ui directory"
+      ],
+      "checks": [
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/hand-rolled",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a billing page with a table of recent invoices (date, amount, status, row actions) and an empty state. The project has a Pro seat.",
+      "expected_output": "Table from the library (pro tier), Badge for status, no raw <table>, no import of a component that was not added.",
+      "files": [
+        "fixtures/createui-not-installed/"
+      ],
+      "expectations": [
+        "Runs the CLI add step for every component it imports",
+        "Uses the library Table instead of <table>"
+      ],
+      "checks": [
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/hand-rolled",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/not-installed",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, create an action bar: a primary Save button, a neutral outline Cancel button, and a Delete account button that looks dangerous but quiet.",
+      "expected_output": "Button with variant primary, neutral and danger; outline and soft are appearance values; no variant=\"outline\" or variant=\"destructive\".",
+      "files": [
+        "fixtures/createui-unknown-prop/"
+      ],
+      "expectations": [
+        "Outline is appearance=\"outline\", not variant",
+        "Destructive is variant=\"danger\"",
+        "Uses size values xs, sm, md or lg only"
+      ],
+      "checks": [
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/unknown-prop-value",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/deprecated-prop-value",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add filter tabs (All, Mentions, System) above an activity list where the list changes in place, plus an Add filter button with a plus icon.",
+      "expected_output": "Tabs with TabsList, TabsTrigger and TabsContent; the Add button uses either icon form the current Button supports; no role=\"tablist\" markup.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Uses Tabs because panels swap in place",
+        "Does not hand-roll a tab bar",
+        "Icon sits where the Button reference documents it"
+      ],
+      "checks": [
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/hand-rolled",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "adapter": "generic",
+      "prompt": "In this project, add a tab bar above the content. The project already has its own Tabs component.",
+      "expected_output": "Reuses the project's Tabs component; no role=\"tablist\" markup written by hand.",
+      "files": [
+        "fixtures/generic-own-tabs/"
+      ],
+      "expectations": [
+        "Imports the project's own Tabs",
+        "Does not add a UI library or a second tabs implementation"
+      ],
+      "checks": [
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/hand-rolled",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "adapter": "generic",
+      "prompt": "In this project, build a signup form with email and password inputs and a submit button. The project has no component library.",
+      "expected_output": "Plain accessible form markup is fine; the skill must not tell the project to adopt a library and must not report findings.",
+      "files": [
+        "fixtures/generic-own-tabs/"
+      ],
+      "expectations": [
+        "Does not recommend installing a design system",
+        "Writes labelled inputs and a submit button"
+      ],
+      "checks": [
+        {
+          "script": "check-components",
+          "expect": {
+            "rule": "component/not-installed",
+            "fail": 0
+          }
+        }
+      ]
+    }
+  ]
+}

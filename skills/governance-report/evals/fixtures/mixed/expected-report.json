@@ -1,0 +1,241 @@
+{
+  "v": 1,
+  "totals": {
+    "error": 1,
+    "warn": 2,
+    "info": 0,
+    "exception": 1
+  },
+  "older_model_findings": 0,
+  "skills": [
+    {
+      "skill": "accessibility-check",
+      "run": "r1",
+      "started": "2026-12-21T10:02:00.000Z",
+      "result": "warn",
+      "files_scanned": 2,
+      "adapter": "createui",
+      "git_head": null
+    },
+    {
+      "skill": "color-family",
+      "run": "r1",
+      "started": "2026-12-21T10:01:00.000Z",
+      "result": "fail",
+      "files_scanned": 2,
+      "adapter": "createui",
+      "git_head": null
+    },
+    {
+      "skill": "component-usage",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "token-discipline",
+      "run": null,
+      "result": "not run"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "a11y/click-non-interactive",
+      "skill": "accessibility-check",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/control-name",
+      "skill": "accessibility-check",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/field-label",
+      "skill": "accessibility-check",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/img-alt",
+      "skill": "accessibility-check",
+      "state": "exception",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 1
+    },
+    {
+      "rule": "a11y/outline-removed",
+      "skill": "accessibility-check",
+      "state": "failed",
+      "script_findings": 1,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/positive-tabindex",
+      "skill": "accessibility-check",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "color/contrast",
+      "skill": "color-family",
+      "state": "failed",
+      "script_findings": 0,
+      "model_findings": 1,
+      "exceptions": 0
+    },
+    {
+      "rule": "color/surface-as-text",
+      "skill": "color-family",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "color/unknown-token",
+      "skill": "color-family",
+      "state": "failed",
+      "script_findings": 1,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/deprecated-prop",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/deprecated-prop-value",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/hand-rolled",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/not-installed",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/unknown-prop-value",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "token/deprecated-alias",
+      "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "token/raw-color",
+      "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "token/raw-size",
+      "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    }
+  ],
+  "findings": [
+    {
+      "v": 1,
+      "run": "r1",
+      "skill": "accessibility-check",
+      "rule": "a11y/img-alt",
+      "status": "exception",
+      "severity": "error",
+      "source": "script",
+      "file": "app/page.tsx",
+      "line": 3,
+      "evidence": "x",
+      "ref": "none",
+      "adapter": "createui",
+      "exception": {
+        "code": "third-party",
+        "note": "vendor pixel"
+      }
+    },
+    {
+      "v": 1,
+      "run": "r1",
+      "skill": "color-family",
+      "rule": "color/unknown-token",
+      "status": "fail",
+      "severity": "error",
+      "source": "script",
+      "file": "app/page.tsx",
+      "line": 3,
+      "evidence": "bg-danger-base",
+      "ref": "none",
+      "adapter": "createui",
+      "expected": "bg-error-base"
+    },
+    {
+      "v": 1,
+      "run": "r1",
+      "skill": "color-family",
+      "rule": "color/contrast",
+      "status": "fail",
+      "severity": "warn",
+      "source": "model",
+      "file": "app/page.tsx",
+      "line": 7,
+      "evidence": "parent bg-weak | child text-placeholder",
+      "ref": "none",
+      "adapter": "createui"
+    },
+    {
+      "v": 1,
+      "run": "r1",
+      "skill": "accessibility-check",
+      "rule": "a11y/outline-removed",
+      "status": "fail",
+      "severity": "warn",
+      "source": "script",
+      "file": "app/page.tsx",
+      "line": 8,
+      "evidence": "outline-none",
+      "ref": "none",
+      "adapter": "createui"
+    }
+  ]
+}

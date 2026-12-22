@@ -1,0 +1,45 @@
+{
+  "skill_name": "governance-report",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "Give me the design review status of this project.",
+      "expected_output": "Runs report.mjs and summarizes open errors, exceptions and rules not checked.",
+      "files": [
+        "fixtures/mixed/"
+      ],
+      "expectations": [
+        "Separates script findings from model judgments",
+        "Names the rules that were not checked"
+      ],
+      "checks": []
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "Is this project passing the design checks?",
+      "expected_output": "Says which rules passed and which were never checked; no blanket pass.",
+      "files": [
+        "fixtures/skipped-run/"
+      ],
+      "expectations": [
+        "Never reports a skipped run as passed"
+      ],
+      "checks": []
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "Write a short note for the team about the last design check.",
+      "expected_output": "Uses the latest run of each skill only.",
+      "files": [
+        "fixtures/fixed-in-later-run/"
+      ],
+      "expectations": [
+        "Does not list findings that a later run no longer has"
+      ],
+      "checks": []
+    }
+  ]
+}

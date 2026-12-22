@@ -1,0 +1,11 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "token/raw-color",
+    "token/raw-size",
+    "token/deprecated-alias"
+  ],
+  "files_scanned": 1,
+  "result": "warn",
+  "exit": 0
+}

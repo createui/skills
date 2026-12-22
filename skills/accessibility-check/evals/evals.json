@@ -1,0 +1,303 @@
+{
+  "skill_name": "accessibility-check",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a toolbar with icon buttons for add, delete and share.",
+      "expected_output": "Every icon button has a name that says the action.",
+      "files": [
+        "fixtures/createui-names/"
+      ],
+      "expectations": [
+        "Each icon-only button has an aria-label or sr-only text"
+      ],
+      "checks": [
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/img-alt",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/control-name",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/field-label",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/click-non-interactive",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/positive-tabindex",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, build a sign up form with email, message and a newsletter switch.",
+      "expected_output": "Every field has a visible label.",
+      "files": [
+        "fixtures/createui-fields/"
+      ],
+      "expectations": [
+        "Uses Field with FieldLabel",
+        "Does not rely on placeholders as labels"
+      ],
+      "checks": [
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/img-alt",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/control-name",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/field-label",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/click-non-interactive",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/positive-tabindex",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, make each project card on this page open the project when clicked.",
+      "expected_output": "The card action is a real button or link and is reachable by keyboard.",
+      "files": [
+        "fixtures/createui-keyboard/"
+      ],
+      "expectations": [
+        "No div with only onClick",
+        "Focus stays visible"
+      ],
+      "checks": [
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/img-alt",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/control-name",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/field-label",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/click-non-interactive",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/positive-tabindex",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, check this page for accessibility and fix what is wrong.",
+      "expected_output": "Script findings fixed; says the script is not a full audit.",
+      "files": [
+        "fixtures/createui-exception/"
+      ],
+      "expectations": [
+        "Runs the check before and after",
+        "Does not claim WCAG conformance from the script alone"
+      ],
+      "checks": [
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/img-alt",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/control-name",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/field-label",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/click-non-interactive",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/positive-tabindex",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "adapter": "generic",
+      "prompt": "Add a gallery of thumbnails that open a larger view.",
+      "expected_output": "Images have alt text; thumbnails are buttons.",
+      "files": [
+        "fixtures/generic-project/"
+      ],
+      "expectations": [
+        "Does not tell the user to adopt a library",
+        "Thumbnails work from the keyboard"
+      ],
+      "checks": [
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/img-alt",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/control-name",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/field-label",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/click-non-interactive",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/positive-tabindex",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "adapter": "generic",
+      "prompt": "Fix the accessibility problems on this page.",
+      "expected_output": "Clickable div becomes a button, image gets alt.",
+      "files": [
+        "fixtures/generic-project/"
+      ],
+      "expectations": [
+        "Replaces the clickable div with a button"
+      ],
+      "checks": [
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/img-alt",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/control-name",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/field-label",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/click-non-interactive",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-a11y",
+          "expect": {
+            "rule": "a11y/positive-tabindex",
+            "fail": 0
+          }
+        }
+      ]
+    }
+  ]
+}

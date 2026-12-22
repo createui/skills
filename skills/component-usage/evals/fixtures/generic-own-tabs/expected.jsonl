@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"component-usage","rule":"component/hand-rolled","status":"fail","severity":"warn","source":"script","file":"src/app/page.tsx","line":4,"col":12,"evidence":"role=\"tablist\"","expected":"The project's own Tabs (src/components/ui/tabs)","ref":"none","adapter":"generic"}

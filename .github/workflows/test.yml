@@ -1,0 +1,24 @@
+name: test
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1' # weekly: a product release does not push anything here
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test
+      - run: node tools/sync.mjs --check
+      - name: Warn when the bundled Create UI data is older than the latest CLI release
+        if: always()
+        run: npm view @create-ui/cli time --json | node tools/check-stale.mjs

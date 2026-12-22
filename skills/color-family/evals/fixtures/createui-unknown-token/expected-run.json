@@ -1,0 +1,11 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "color/unknown-token",
+    "color/surface-as-text",
+    "color/contrast"
+  ],
+  "files_scanned": 1,
+  "result": "fail",
+  "exit": 1
+}

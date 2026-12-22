@@ -1,0 +1,14 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "a11y/img-alt",
+    "a11y/control-name",
+    "a11y/field-label",
+    "a11y/click-non-interactive",
+    "a11y/positive-tabindex",
+    "a11y/outline-removed"
+  ],
+  "files_scanned": 1,
+  "result": "pass",
+  "exit": 0
+}

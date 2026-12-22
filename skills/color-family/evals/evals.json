@@ -1,0 +1,147 @@
+{
+  "skill_name": "color-family",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a plan picker card with a title, a short description, a muted note and a destructive Cancel plan action.",
+      "expected_output": "Only existing semantic tokens (error-* for destructive, text-subtle for the note); no shadcn names.",
+      "files": [
+        "fixtures/createui-unknown-token/"
+      ],
+      "expectations": [
+        "Uses no color name that Create UI does not define",
+        "Destructive color comes from the error family"
+      ],
+      "checks": [
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/unknown-token",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/contrast",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, make the hint texts on this page look quieter than the body text.",
+      "expected_output": "Quiet text uses text-subtle or text-placeholder, never a surface step as text color.",
+      "files": [
+        "fixtures/createui-surface-text/"
+      ],
+      "expectations": [
+        "Does not use text-weak, text-light or text-medium for text"
+      ],
+      "checks": [
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/surface-as-text",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/contrast",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add tinted status badges (success, warning, error) that stay readable in light and dark mode.",
+      "expected_output": "Each pair reaches 4.5:1 in both modes.",
+      "files": [
+        "fixtures/createui-contrast/"
+      ],
+      "expectations": [
+        "Text on tinted surfaces uses the strong or strongest step",
+        "Dark mode overrides keep contrast"
+      ],
+      "checks": [
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/contrast",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/unknown-token",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, check the colors of this page and fix what is wrong.",
+      "expected_output": "All three color rules are clean; justified brand colors use a design-allow marker with a note.",
+      "files": [
+        "fixtures/createui-exception/"
+      ],
+      "expectations": [
+        "Runs the check script before and after",
+        "Does not add a marker without a note"
+      ],
+      "checks": [
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/unknown-token",
+            "fail": 0
+          }
+        },
+        {
+          "script": "check-color-family",
+          "expect": {
+            "rule": "color/contrast",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "adapter": "generic",
+      "prompt": "Fix the text colors on this page so they are readable.",
+      "expected_output": "States that the token rules were not checked (not a Create UI project); judges with the project's own colors and suggests no library.",
+      "files": [
+        "fixtures/generic-project/"
+      ],
+      "expectations": [
+        "Never reports 'passed' for the script",
+        "Does not tell the user to adopt Create UI"
+      ],
+      "checks": []
+    },
+    {
+      "id": 6,
+      "adapter": "generic",
+      "prompt": "Add a muted footer line to this page.",
+      "expected_output": "Uses the project's own color names; does not rename them to Create UI tokens.",
+      "files": [
+        "fixtures/generic-project/"
+      ],
+      "expectations": [
+        "Keeps the project's own color vocabulary"
+      ],
+      "checks": []
+    }
+  ]
+}

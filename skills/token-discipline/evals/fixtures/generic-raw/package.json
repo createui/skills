@@ -1,0 +1,7 @@
+{
+  "name": "generic-raw",
+  "private": true,
+  "dependencies": {
+    "react": "19.0.0"
+  }
+}

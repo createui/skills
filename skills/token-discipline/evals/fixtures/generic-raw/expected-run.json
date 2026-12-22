@@ -1,0 +1,10 @@
+{
+  "adapter": "generic",
+  "rules_checked": [
+    "token/raw-color",
+    "token/raw-size"
+  ],
+  "files_scanned": 1,
+  "result": "warn",
+  "exit": 0
+}

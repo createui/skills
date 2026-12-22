@@ -1,0 +1,175 @@
+{
+  "v": 1,
+  "totals": {
+    "error": 0,
+    "warn": 0,
+    "info": 0,
+    "exception": 0
+  },
+  "older_model_findings": 1,
+  "skills": [
+    {
+      "skill": "accessibility-check",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "color-family",
+      "run": "r2",
+      "started": "2026-12-21T10:02:00.000Z",
+      "result": "pass",
+      "files_scanned": 2,
+      "adapter": "createui",
+      "git_head": null
+    },
+    {
+      "skill": "component-usage",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "token-discipline",
+      "run": null,
+      "result": "not run"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "a11y/click-non-interactive",
+      "skill": "accessibility-check",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/control-name",
+      "skill": "accessibility-check",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/field-label",
+      "skill": "accessibility-check",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/img-alt",
+      "skill": "accessibility-check",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/outline-removed",
+      "skill": "accessibility-check",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/positive-tabindex",
+      "skill": "accessibility-check",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "color/contrast",
+      "skill": "color-family",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "color/surface-as-text",
+      "skill": "color-family",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "color/unknown-token",
+      "skill": "color-family",
+      "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/deprecated-prop",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/deprecated-prop-value",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/hand-rolled",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/not-installed",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "component/unknown-prop-value",
+      "skill": "component-usage",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "token/deprecated-alias",
+      "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "token/raw-color",
+      "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "token/raw-size",
+      "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    }
+  ],
+  "findings": []
+}

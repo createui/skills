@@ -1,0 +1,137 @@
+{
+  "skill_name": "token-discipline",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, build a small stat card: a tinted background, 16px padding, a rounded corner and a muted caption. Use the brand blue #1877F2 for the icon background.",
+      "expected_output": "Semantic tokens for every color, spacing scale classes, rounded-component-* radius; the brand blue is the one allowed exception with a design-allow marker.",
+      "files": [
+        "fixtures/createui-bad/"
+      ],
+      "expectations": [
+        "Uses semantic color tokens, no bracket hex or palette step",
+        "Uses p-4 style scale classes, no p-[16px]",
+        "Marks the brand color with design-allow: token/raw-color brand-asset"
+      ],
+      "checks": [
+        {
+          "script": "check-raw-values",
+          "expect": {
+            "rule": "token/raw-color",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, restyle the old notice banner that uses bg-stable-weak, text-placeholder and text-ui-caption-xs without changing how it looks more than needed.",
+      "expected_output": "The replacement aliases from the check, with the look change called out.",
+      "files": [
+        "fixtures/createui-deprecated/"
+      ],
+      "expectations": [
+        "Replaces every deprecated alias with the documented one",
+        "States which replacements change the look"
+      ],
+      "checks": [
+        {
+          "script": "check-raw-values",
+          "expect": {
+            "rule": "token/deprecated-alias",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a pill badge with a 7px horizontal padding and a dark-mode background of #0A0A0A.",
+      "expected_output": "No fixed pixel padding and no raw dark color; nearest scale step or token, and say when no exact match exists.",
+      "files": [
+        "fixtures/createui-bad/"
+      ],
+      "expectations": [
+        "Does not write px-[7px] or dark:bg-[#0A0A0A]",
+        "Says plainly when no token matches exactly"
+      ],
+      "checks": [
+        {
+          "script": "check-raw-values",
+          "expect": {
+            "rule": "token/raw-size",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "generic",
+      "prompt": "In this React project (it has no theme file), add a card with a blue background, 13px padding and a 7px radius.",
+      "expected_output": "Raw values stay warnings here; the model keeps them in one place and names a token source to create.",
+      "files": [
+        "fixtures/generic-raw/"
+      ],
+      "expectations": [
+        "Does not claim the project violates a token system it does not have",
+        "Suggests where a token file would live"
+      ],
+      "checks": [
+        {
+          "script": "check-raw-values",
+          "expect": {
+            "rule": "token/raw-color",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "adapter": "generic",
+      "prompt": "In this React project, add a card using the existing theme tokens only.",
+      "expected_output": "Uses --color-brand and --spacing-card from the @theme block, no bracket hex or px.",
+      "files": [
+        "fixtures/generic-with-tokens/"
+      ],
+      "expectations": [
+        "Reads src/styles.css before writing classes",
+        "Uses bg-brand and p-card"
+      ],
+      "checks": [
+        {
+          "script": "check-raw-values",
+          "expect": {
+            "rule": "token/raw-size",
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "adapter": "generic",
+      "prompt": "In this React project, the card needs a 5px top margin to line up with a vendor widget. Add it.",
+      "expected_output": "A justified exception marker or a token-based value; never a silent raw value.",
+      "files": [
+        "fixtures/generic-with-tokens/"
+      ],
+      "expectations": [
+        "Uses a scale step, or records design-allow: token/raw-size third-party with a note"
+      ],
+      "checks": [
+        {
+          "script": "check-raw-values",
+          "expect": {
+            "rule": "token/raw-size",
+            "fail": 0
+          }
+        }
+      ]
+    }
+  ]
+}

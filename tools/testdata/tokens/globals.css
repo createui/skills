@@ -1,0 +1,14 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --color-primary-500: var(--color-indigo-500);
+  --color-primary-600: var(--color-indigo-600);
+  --color-neutral-100: var(--color-zinc-100);
+  --color-neutral-400: var(--color-zinc-400);
+  --color-neutral-500: var(--color-zinc-500);
+  --color-neutral-900: var(--color-zinc-900);
+}
+
+.dark {
+  --color-neutral-100: var(--color-zinc-900);
+}

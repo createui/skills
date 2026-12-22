@@ -1,0 +1,13 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "component/hand-rolled",
+    "component/not-installed",
+    "component/unknown-prop-value",
+    "component/deprecated-prop-value",
+    "component/deprecated-prop"
+  ],
+  "files_scanned": 1,
+  "result": "pass",
+  "exit": 0
+}

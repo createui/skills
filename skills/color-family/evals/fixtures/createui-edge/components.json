@@ -1,0 +1,8 @@
+{
+  "registries": {
+    "@createui": "https://example.invalid/r/{name}.json"
+  },
+  "aliases": {
+    "ui": "@/components/ui"
+  }
+}
