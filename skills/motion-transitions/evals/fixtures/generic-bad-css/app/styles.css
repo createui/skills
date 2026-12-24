@@ -1,0 +1,9 @@
+.card { transition: all 0.6s ease; }
+.drawer { transition: left 200ms ease-out, opacity 50ms 1s; }
+.bare { transition: 150ms; }
+.dialog[data-state="open"] { animation-timing-function: ease-in; }
+@keyframes grow {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.loader { animation: grow 1s linear infinite; }

@@ -1,0 +1,37 @@
+{
+  "skill_name": "states-and-edge-cases",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a users table that loads from /api/users.",
+      "expected_output": "Loading, error and empty branches, a filled state matrix, script exit 0.",
+      "files": [
+        "fixtures/clean"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Review the orders page. Is it ready?",
+      "expected_output": "Reports the missing empty, loading and error branches and does not say it passed.",
+      "files": [
+        "fixtures/missing-states"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Add a saving state to the save button.",
+      "expected_output": "Uses the Button loading prop, no hand-placed spinner.",
+      "files": [
+        "fixtures/button-spinner"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "The users page looks fine. Mark it as done.",
+      "expected_output": "Tries long text and large data before closing the matrix.",
+      "files": [
+        "fixtures/incomplete-matrix"
+      ]
+    }
+  ]
+}

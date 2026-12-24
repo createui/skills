@@ -1,8 +1,12 @@
 # Create UI Skills
 
-Skills for AI coding agents that build React UI, with Create UI or your own component library. The check skills record machine-readable findings, and the governance report adds them up. All five are at v0.1.0 and will improve release by release.
+Skills for AI coding agents that build React UI, with Create UI or your own component library. The check skills record machine-readable findings, and the governance report adds them up. All skills will improve release by release.
 
 License: MIT, see [LICENSE](LICENSE).
+
+## Building with Create UI?
+
+For how to do something with Create UI (component APIs, tokens, responsive layout, composition), start with the product's own `createui` skill. Install it with `npx @create-ui/cli@next skill`; see [Agent Skill](https://createui.co/docs/skill). The skills here are separate and narrow: each one covers a single topic.
 
 ## Skills in this release
 
@@ -26,17 +30,71 @@ Picks the library component over hand-rolled markup, imports only installed comp
 
 Triggers before the agent writes or edits React/JSX UI that needs a button, input, select, textarea, table, tabs, switch, toggle, dialog, modal, progress bar, badge, alert or divider.
 
+### design-critique
+
+Scores the design of a React screen or page on a fixed rubric: hierarchy, emphasis, rhythm, type restraint and composition. Every score cites a file line or a screen observation. For Create UI projects and other React projects. A script counts competing primary buttons, inverted heading sizes and too many different text sizes, font weights or gap sizes.
+
+Triggers when you ask to critique, review or score the design of a screen or page built in React/JSX, for example "is this page any good", "why does this look busy" or "rate this dashboard".
+
+### figma-parity
+
+Compares saved Figma MCP exports with your React code and lists differences in spacing, radius, colors and variant properties. Spacing and radius must match exactly (0px threshold), and colors are compared by value, not by token name. For Create UI projects and other React projects. It needs saved exports in `figma-parity/`: the agent reads Figma through the Figma MCP server and saves them there. A script does the comparison without a model and never calls Figma. Without an export, nothing is checked. The script reads Tailwind classes only, not CSS rules or style objects, and it does not check which element has each value.
+
+Triggers when the agent builds UI from a Figma frame, checks that a React component still matches its Figma design or reviews Code Connect mappings.
+
 ### governance-report
 
 Builds a design review report from the findings recorded in `.design-review/`: what failed, what passed, what has an exception and what nobody checked. It checks no source file.
 
 Triggers when you ask for a status, audit, summary or report on design, accessibility, token, color or component checks, and after the agent runs the check skills on React/JSX UI.
 
+### motion-transitions
+
+Guides animations and transitions: duration, easing, enter and exit, animated properties and reduced motion. A script checks the measurable rules.
+
+Triggers when the agent writes, edits or reviews hover and press states, dialogs, popovers, drawers, toasts, accordions, loaders and entrances.
+
+### performance
+
+Finds loading and rendering cost problems in React UI source and tells how to measure the rest. A script checks what the source shows.
+
+Triggers when the agent writes or reviews images, video, iframes, web fonts, animations, icon imports and `"use client"` boundaries, or when a page shifts, paints late or ships too much JavaScript.
+
+### spacing-radius-density
+
+Guides spacing, corner radius and density. A script checks nested radius, arbitrary spacing values, density values and small controls.
+
+Triggers when the agent writes or reviews cards, forms, toolbars, dialogs, tables or nested boxes, picks padding, gap or radius classes, or changes density.
+
+### states-and-edge-cases
+
+Covers empty, loading, error, disabled, long text, large data and partial data states. A script finds missing branches and an incomplete state matrix.
+
+Triggers when the agent builds or reviews a view that shows data, such as a list, table, dashboard, search result, feed or form submit.
+
+### theming
+
+Covers light and dark theme support, the Create UI theme scopes and tokens defined per theme. A script checks the measurable rules.
+
+Triggers when the agent adds or edits theme toggles, theme providers, dark mode classes, CSS color tokens or `prefers-color-scheme`.
+
 ### token-discipline
 
 Keeps styling on theme tokens instead of raw values. For Create UI projects and React projects with their own theme tokens. A script finds raw values.
 
 Triggers before the agent writes or edits styled React/JSX UI (a card, page, form, dashboard, dialog, table or banner), and when it restyles or fixes hardcoded values: color, hex, spacing, padding, margin, gap, radius, font size, Tailwind classes, style objects and deprecated token aliases.
+
+### typography
+
+Covers type classes, heading levels, line length, tabular figures, truncation and punctuation. A script checks the measurable rules.
+
+Triggers when the agent writes or reviews headings, paragraphs, tables, prices, counters, truncated labels and quoted copy.
+
+### ux-writing
+
+Guides interface text: labels, help text, error messages, empty states and confirmations. A script checks the measurable rules.
+
+Triggers when the agent writes or reviews button and link labels, forms, errors, empty states, confirmation dialogs and toasts.
 
 ## Layout
 
@@ -66,6 +124,8 @@ One eval run on 21 December 2026: 25 scenarios in small sandbox projects. It com
 - `accessibility-check`, `color-family` and `component-usage`: no proven gain. Some results were worse with the skill (`color-family` with Sonnet, `component-usage` with Haiku).
 
 Skill descriptions and script paths changed after that run. A smaller check of triggering only (one run per scenario, Haiku) showed no clear improvement: the scenario's skill triggered in 6 of 25 runs (25 of 75 before), and `token-discipline` in 1 of 6 (0 of 18 before).
+
+`design-critique`, `figma-parity`, `motion-transitions`, `performance`, `spacing-radius-density`, `states-and-edge-cases`, `theming`, `typography` and `ux-writing` have not been measured.
 
 Limits: the scorer is the same script the skills run, so the results favor the skills. Repeats were few and the projects small.
 

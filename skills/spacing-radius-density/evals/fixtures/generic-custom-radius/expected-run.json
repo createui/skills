@@ -1,0 +1,13 @@
+{
+  "adapter": "generic",
+  "rules_checked": [
+    "spacing/arbitrary-value",
+    "radius/nested-mismatch",
+    "radius/nested-unverified",
+    "density/invalid-value",
+    "target/too-small"
+  ],
+  "files_scanned": 1,
+  "result": "pass",
+  "exit": 0
+}

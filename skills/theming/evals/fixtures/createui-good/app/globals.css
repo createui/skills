@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark, .dark *):not(:where(.dark .light, .dark .light *):not(:where(.dark .light .dark, .dark .light .dark *):not(:where(.dark .light .dark .light, .dark .light .dark .light *)))));
+
+:root,
+.light {
+  --color-banner: #fff7e6;
+  /* design-allow: theme/missing-token brand-asset: logo color is the same in both modes */
+  --color-logo: #ff5500;
+  --color-link: var(--color-primary-base);
+}
+
+.dark {
+  --color-banner: #3a2a00;
+}
+
+@layer base {
+  :root,
+  .light {
+    color-scheme: light;
+  }
+  .dark {
+    color-scheme: dark;
+  }
+}

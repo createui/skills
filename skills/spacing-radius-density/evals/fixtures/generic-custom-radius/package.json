@@ -1,0 +1,7 @@
+{
+  "name": "g",
+  "private": true,
+  "dependencies": {
+    "react": "19.0.0"
+  }
+}

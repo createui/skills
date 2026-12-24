@@ -5,9 +5,18 @@ import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { test } from 'node:test'
+import { after, test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { validateFinding, validateRun } from '../scripts/_lib/finding.mjs'
+
+// Only the folders this file created; removed even when a test fails.
+const created = []
+const mkTmp = (prefix) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix))
+  created.push(dir)
+  return dir
+}
+after(() => created.forEach((dir) => fs.rmSync(dir, { recursive: true, force: true })))
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const skillDir = path.resolve(here, '..')
@@ -17,7 +26,7 @@ const fixturesDir = path.join(here, 'fixtures')
 const fixtures = fs.readdirSync(fixturesDir).sort()
 
 const copyFixture = (name) => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), `td-${name}-`))
+  const dir = mkTmp(`td-${name}-`)
   fs.cpSync(path.join(fixturesDir, name), dir, { recursive: true })
   return dir
 }

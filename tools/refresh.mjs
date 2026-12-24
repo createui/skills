@@ -46,6 +46,20 @@ export function extract(product, tag, dir) {
   return { ref: `${tag}@${sha.slice(0, 9)}`, committed }
 }
 
+// Skills whose fixtures update-expected can run: they have fixtures and a check-*.mjs script.
+export function checkedSkills(root = repoRoot) {
+  return skillNames(root).filter((skill) => {
+    const dir = path.join(root, 'skills', skill)
+    return fs.existsSync(path.join(dir, 'evals/fixtures')) && fs.readdirSync(path.join(dir, 'scripts')).some((f) => /^check-.*\.mjs$/.test(f))
+  })
+}
+
+// Skills that have fixtures and are left out of checkedSkills, so their expected files stay as they are.
+export function skippedSkills(root = repoRoot) {
+  const checked = checkedSkills(root)
+  return skillNames(root).filter((skill) => !checked.includes(skill) && fs.existsSync(path.join(root, 'skills', skill, 'evals/fixtures')))
+}
+
 const node = (...args) => spawnSync(process.execPath, args, { cwd: repoRoot, stdio: 'inherit' }).status
 
 function arg(name) {
@@ -85,8 +99,8 @@ async function main() {
   const synced = node('tools/sync.mjs')
   if (synced !== 0) return synced ?? 1
   const write = process.argv.includes('--write-expected') ? ['--write'] : []
-  for (const skill of skillNames()) {
-    if (!fs.existsSync(path.join(repoRoot, 'skills', skill, 'evals/fixtures'))) continue
+  for (const skill of skippedSkills()) console.log(`refresh: ${skill}: no check-*.mjs, fixtures not regenerated`)
+  for (const skill of checkedSkills()) {
     const status = node('tools/update-expected.mjs', skill, ...write)
     if (status !== 0) return status ?? 1
   }

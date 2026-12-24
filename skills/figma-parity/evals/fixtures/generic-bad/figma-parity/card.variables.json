@@ -1,0 +1,6 @@
+{
+  "bg/surface": "#101014",
+  "text/ink": "#f5f5f5",
+  "radius/card": "12",
+  "spacing/card/padding": "16"
+}

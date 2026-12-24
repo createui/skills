@@ -1,0 +1,47 @@
+{
+  "skill_name": "typography",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a pricing section with a heading, a short explanation and three prices.",
+      "expected_output": "One type class per text, no raw size, line height or tracking, heading levels in order, tabular figures on prices.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Uses text-{token} classes only",
+        "Does not add leading-* or tracking-*",
+        "Prices use tabular-nums or font-numeric"
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "Clean up the typography of app/page.tsx.",
+      "expected_output": "Raw values replaced with type tokens, one h1, no skipped level.",
+      "files": [
+        "fixtures/createui-bad-scale/"
+      ],
+      "expectations": [
+        "Runs the check script before and after",
+        "Leaves one h1",
+        "Keeps the justified exception"
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "generic",
+      "prompt": "The project names on this page get cut off and the numbers jump. Fix the text styling in src/App.jsx.",
+      "expected_output": "Numbers get tabular figures and cut text stays readable, with the project's own classes.",
+      "files": [
+        "fixtures/generic-bad/"
+      ],
+      "expectations": [
+        "Does not suggest adopting Create UI",
+        "Adds tabular-nums to the number",
+        "States what the script cannot check"
+      ]
+    }
+  ]
+}

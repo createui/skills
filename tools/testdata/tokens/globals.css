@@ -12,3 +12,33 @@
 .dark {
   --color-neutral-100: var(--color-zinc-900);
 }
+
+@theme {
+  --radius-sm: 4px;
+  --duration-base: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-base: 150ms;
+  }
+}
+
+@layer base {
+  :root, [data-shape="rounded"] {
+    --radius-item: 8px;
+  }
+}
+
+@media (max-width: 1279px) {
+  :root, [data-shape="rounded"] {
+    --radius-item: 6px;
+  }
+}
+
+@theme inline {
+  --color-static: var(--color-static);
+  --text-color-static: var(--color-static);
+  --border-color-light: var(--color-stroke-light);
+  --ring-color-light: var(--color-stroke-light);
+}

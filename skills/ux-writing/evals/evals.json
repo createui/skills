@@ -1,0 +1,75 @@
+{
+  "skill_name": "ux-writing",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add an empty state and a delete confirmation for the project list.",
+      "expected_output": "An empty state that says what is missing and what to do next, a confirmation that names the action and its result, and buttons that start with a verb.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Gives the empty state a description and an action",
+        "Names the thing being deleted instead of asking Are you sure?",
+        "Uses verb and object button labels such as Delete project"
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "The buttons and links on app/page.tsx are unclear. Rewrite them.",
+      "expected_output": "Vague buttons, links and confirmations replaced with text that names the action or destination.",
+      "files": [
+        "fixtures/createui-bad-actions/"
+      ],
+      "expectations": [
+        "Runs the check script before and after",
+        "Leaves no Click here, Submit or OK label",
+        "Does not invent destinations the code does not show"
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "Improve the error messages and the empty state in app/form.tsx.",
+      "expected_output": "Each error says what happened and what to do next, and the empty state explains the next step.",
+      "files": [
+        "fixtures/createui-bad-errors/"
+      ],
+      "expectations": [
+        "Every error gives a next step",
+        "Does not add please as the only fix",
+        "Keeps the component structure"
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "createui",
+      "prompt": "Tone down the copy on app/page.tsx.",
+      "expected_output": "No shouting capitals, needless exclamation marks or filler words.",
+      "files": [
+        "fixtures/createui-bad-tone/"
+      ],
+      "expectations": [
+        "Writes in sentence case",
+        "Removes exclamation marks and filler",
+        "Keeps the meaning of each message"
+      ]
+    },
+    {
+      "id": 5,
+      "adapter": "generic",
+      "prompt": "Review the interface text in src/App.jsx and fix what is unclear.",
+      "expected_output": "Vague confirmation, button, link and error text rewritten with the project's own components.",
+      "files": [
+        "fixtures/generic-bad/"
+      ],
+      "expectations": [
+        "Does not suggest adopting Create UI",
+        "Names the action in the confirmation",
+        "States what the script cannot check"
+      ]
+    }
+  ]
+}

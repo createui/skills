@@ -4,13 +4,20 @@ import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { test } from 'node:test'
+import { after, test } from 'node:test'
 import { detect, resolveAliasDir } from '../shared/lib/adapter.mjs'
 import { walkFiles } from '../shared/lib/walk.mjs'
 import { findTags } from '../shared/lib/jsx.mjs'
 import { repoRoot, skillNames } from './sync.mjs'
 
-const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'walk-'))
+// Only the folders this file created; removed even when a test fails.
+const created = []
+const tmp = () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'walk-'))
+  created.push(dir)
+  return dir
+}
+after(() => created.forEach((dir) => fs.rmSync(dir, { recursive: true, force: true })))
 const write = (file, text) => {
   fs.mkdirSync(path.dirname(file), { recursive: true })
   fs.writeFileSync(file, text)
@@ -65,6 +72,9 @@ function projectWithSkills() {
   write(path.join(root, 'components.json'), '{"registries":{"@createui":"https://createui.co/r/{name}.json"}}')
   write(path.join(root, 'app', 'globals.css'), '@theme { --color-brand: #123456; }\n')
   write(path.join(root, 'app', 'page.tsx'), 'export default function Page() {\n  return <main className="bg-static text-body">Hello</main>\n}\n')
+  // figma-parity exits 3 (skipped) without a saved export, so give it a small one that matches the page.
+  write(path.join(root, 'figma-parity', 'page.json'), '{"code":["app/page.tsx"],"variables":"figma-parity/page.variables.json"}')
+  write(path.join(root, 'figma-parity', 'page.variables.json'), '{"bg/base":"#ffffff"}')
   for (const home of ['.claude/skills', '.agents/skills', 'skills']) fs.cpSync(path.join(repoRoot, 'skills'), path.join(root, home), { recursive: true })
   return root
 }
@@ -83,7 +93,8 @@ for (const script of CHECKS) {
     assert.deepEqual(rows(root, 'findings.jsonl'), [])
     const [last] = rows(root, 'runs.jsonl').slice(-1)
     assert.notEqual(last.result, 'skipped')
-    assert.equal(last.files_scanned, 1)
+    // theming and performance also read the one CSS file of the project.
+    assert.equal(last.files_scanned, /check-(theming|performance)\.mjs$/.test(script) ? 2 : 1)
   })
 }
 

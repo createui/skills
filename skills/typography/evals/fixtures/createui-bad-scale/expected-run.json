@@ -1,0 +1,14 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "typography/raw-size",
+    "typography/unknown-token",
+    "typography/heading-order",
+    "typography/tabular-nums",
+    "typography/truncation",
+    "typography/punctuation"
+  ],
+  "files_scanned": 1,
+  "result": "fail",
+  "exit": 1
+}

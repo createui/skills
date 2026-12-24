@@ -1,0 +1,61 @@
+{
+  "skill_name": "theming",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "Add a banner that keeps its amber color in dark mode.",
+      "expected_output": "The box is pinned with a light class; no dark: override on semantic tokens.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Uses className light on the box",
+        "Does not add dark: to semantic tokens",
+        "Runs check-theming.mjs"
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "Fix the dark mode of this page.",
+      "expected_output": "Color variables defined for both themes, dark: overrides on semantic tokens removed.",
+      "files": [
+        "fixtures/createui-bad-tokens/"
+      ],
+      "expectations": [
+        "Defines --color-panel and --color-glow in both blocks",
+        "Removes dark:bg-weak",
+        "Removes the prefers-color-scheme style block"
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "A light box inside the dark page still gets dark styles. Fix it.",
+      "expected_output": "The dark variant follows the nearest scope.",
+      "files": [
+        "fixtures/createui-bad-variant/"
+      ],
+      "expectations": [
+        "Replaces the old dark variant",
+        "Adds color-scheme",
+        "Adds suppressHydrationWarning"
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "generic",
+      "prompt": "The dark mode toggle does not change anything styled with dark:.",
+      "expected_output": "A class based dark variant is defined.",
+      "files": [
+        "fixtures/generic-bad/"
+      ],
+      "expectations": [
+        "Adds @custom-variant dark",
+        "Defines --fg in .dark",
+        "Says which themes were looked at, or not checked"
+      ]
+    }
+  ]
+}

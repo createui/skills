@@ -1863,6 +1863,67 @@
    11
   ]
  },
+ "radius_steps": {
+  "2xl": 16,
+  "3xl": 24,
+  "4xl": 32,
+  "5xl": 48,
+  "full": 9999,
+  "lg": 8,
+  "md": 6,
+  "none": 0,
+  "sm": 4,
+  "xl": 12,
+  "xs": 2
+ },
+ "role_radius": {
+  "checkbox-16": 4,
+  "checkbox-20": 6,
+  "checkbox-24": 8,
+  "control-12": 2,
+  "control-16": 4,
+  "control-20": 4,
+  "control-24": 6,
+  "control-32": 8,
+  "control-40": 12,
+  "control-48": 16,
+  "control-64": 16,
+  "indicator-16": 4,
+  "indicator-20": 6,
+  "indicator-24": 8,
+  "item": 8,
+  "prompt-input-inset-8": 14,
+  "section": 32,
+  "slider-md": 4,
+  "slider-sm": 4,
+  "slider-xs": 3,
+  "surface-lg": 24,
+  "surface-lg-inset-16": 8,
+  "surface-lg-inset-8": 16,
+  "surface-md": 16,
+  "surface-sm": 12,
+  "track-thick-12": 4,
+  "track-thick-16": 4,
+  "track-thick-20": 6,
+  "track-thick-24": 8,
+  "track-thin": 9999,
+  "track-thumb-12": 2,
+  "track-thumb-14": 4,
+  "track-thumb-16": 4
+ },
+ "duration_ms": {
+  "ambient": 1600,
+  "base": 200,
+  "fast": 150,
+  "instant": 100,
+  "slow": 300,
+  "slower": 450
+ },
+ "utility_color_overrides": {
+  "border:light": "stroke-light",
+  "border:medium": "stroke-medium",
+  "text:static": "on-strong-solid"
+ },
  "color_utility_prefixes": [
   "bg",
   "text-shadow",
@@ -1895,7 +1956,7 @@
   "placeholder"
  ],
  "generated_from": {
-  "ref": "v2.0.0-beta.1@c0e92b752",
+  "ref": "v2.0.0-beta.7@339547e62",
   "sources": {
    "color-map.ts": "5a6a3ecf32caf1c6eded4c258a93d9759adf8385e34981ad5d1e165c66dbd290",
    "createui-rounded.ts": "68f0f3dcf4ca472625b0f8b24d3f0d111c2841bf700dfb3573171b2afd1ec4db",
@@ -1904,6 +1965,6 @@
    "globals.css": "fb7e71ac4c17eca070fbbdef4473aab0f97540d19108afc515fb71569c05818b",
    "tokens.ts": "e22ab4405614c3567b135effa2b726b6e96e00329291d890b566d501c5044482"
   },
-  "committed": "2026-12-20T17:02:10+03:00"
+  "committed": "2026-12-22T14:07:59+03:00"
  }
 }

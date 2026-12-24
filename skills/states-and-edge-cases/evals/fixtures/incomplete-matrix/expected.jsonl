@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"states-and-edge-cases","rule":"state/matrix-incomplete","status":"fail","severity":"error","source":"script","file":"app/users.tsx","line":3,"col":54,"evidence":"state matrix 5/7","expected":"close in .design-review/state-matrix.json: long-text, large-data","ref":"cui:states","adapter":"createui"}

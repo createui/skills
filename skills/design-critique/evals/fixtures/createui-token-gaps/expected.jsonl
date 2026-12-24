@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"design-critique","rule":"design-critique/gap-variety","status":"fail","severity":"warn","source":"script","file":"app/page.tsx","line":11,"col":30,"evidence":"5 different component gap steps in px in one file: 4, 8, 12, 16, 24","expected":"at most 4 component gap steps in px","ref":"none","adapter":"createui"}

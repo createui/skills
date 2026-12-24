@@ -1,0 +1,15 @@
+{
+  "adapter": "generic",
+  "rules_checked": [
+    "motion/transition-all",
+    "motion/layout-property",
+    "motion/reduced-motion",
+    "motion/duration-range",
+    "motion/exit-slower",
+    "motion/ease-in-enter",
+    "motion/infinite"
+  ],
+  "files_scanned": 1,
+  "result": "fail",
+  "exit": 1
+}

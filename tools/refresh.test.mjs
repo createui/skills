@@ -4,13 +4,20 @@ import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import test from 'node:test'
-import { publishedVersions, staleness } from './check-stale.mjs'
+import test, { after } from 'node:test'
+import { MAX_DATA_AGE_DAYS, publishedVersions, staleness } from './check-stale.mjs'
 import { build, parseAliases } from './gen-data.mjs'
-import { extract } from './refresh.mjs'
+import { checkedSkills, extract, skippedSkills } from './refresh.mjs'
 import { repoRoot } from './sync.mjs'
 
-const temp = (name) => fs.mkdtempSync(path.join(os.tmpdir(), `${name}-`))
+// Only the folders this file created; removed even when a test fails.
+const created = []
+const temp = (name) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), `${name}-`))
+  created.push(dir)
+  return dir
+}
+after(() => created.forEach((dir) => fs.rmSync(dir, { recursive: true, force: true })))
 
 test('generators still run when called through a symlinked path (macOS /tmp)', () => {
   const link = path.join(temp('link'), 'repo')
@@ -44,7 +51,7 @@ const X_LAYOUT_ADVICE = {
 })
 
 const versions = (...list) => publishedVersions(JSON.stringify(Object.fromEntries([['modified', '2030-01-01T00:00:00Z'], ...list.map((v) => [v, '2030-01-01T00:00:00Z'])])))
-const beta = { a: { ref: 'v2.0.0-beta.1@abc1234' } }
+const beta = { a: { ref: 'v2.0.0-beta.1@abc1234', committed: '2030-01-01T00:00:00Z' } }
 
 test('staleness ignores a late publish of the same version', () => {
   assert.deepEqual(staleness(beta, versions('0.9.1', '2.0.0-beta.1')), [])
@@ -63,10 +70,35 @@ test('staleness warns on the final release', () => {
   assert.match(staleness(beta, versions('2.0.0-beta.2', '2.0.0'))[0], /cli 2\.0\.0 is newer/)
 })
 
-test('staleness does not compare the next channel with another prerelease of the same version', () => {
+test('staleness does not compare the next channel by version number with another prerelease of the same version', () => {
   assert.deepEqual(staleness(beta, versions('2.0.0-next.2', '2.0.0-next.3')), [])
   assert.match(staleness(beta, versions('2.1.0-next.0'))[0], /2\.1\.0-next\.0 is newer/)
   assert.match(staleness({ a: { ref: 'v2.0.0-next.2@abc1234' } }, versions('2.0.0-next.3'))[0], /next\.3 is newer/)
+})
+
+const published = (times) => publishedVersions(JSON.stringify(times))
+const at = (day) => Date.parse(`2030-01-${day}T00:00:00Z`)
+const nextAfter = published({ '2.0.0-next.2': '2029-12-20T00:00:00Z', '2.0.0-next.3': '2030-01-02T00:00:00Z' })
+
+test('staleness reports a later next publish once the data is older than the limit', () => {
+  assert.equal(MAX_DATA_AGE_DAYS, 7)
+  assert.deepEqual(staleness(beta, nextAfter, at('08')), [])
+  assert.match(staleness(beta, nextAfter, at('09'))[0], /8 days old, and @create-ui\/cli 2\.0\.0-next\.3 was published after it/)
+})
+
+test('staleness stays quiet on old data when next was published before it', () => {
+  assert.deepEqual(staleness(beta, published({ '2.0.0-next.2': '2029-12-20T00:00:00Z' }), at('30')), [])
+})
+
+test('staleness says so when the data has no commit time to compare with next', () => {
+  assert.match(staleness({ a: { ref: 'v2.0.0-beta.1@abc1234' } }, nextAfter, at('30'))[0], /no commit time/)
+})
+
+test('refresh only regenerates fixtures of skills that have a check script', () => {
+  const skills = checkedSkills()
+  assert.ok(skills.includes('accessibility-check'))
+  // Equality, so a skill that drops out of the list by accident is named here.
+  assert.deepEqual(skippedSkills(), ['governance-report'], 'it has fixtures and report.mjs, no check-*.mjs')
 })
 
 test('staleness reports an unreadable version list or source ref', () => {

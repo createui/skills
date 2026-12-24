@@ -1,0 +1,1 @@
+<div className="bg-[var(--bg\/surface,#101014)] rounded-[var(--radius\/card,12px)] p-[var(--spacing\/card\/padding,16px)] gap-[8px] text-[color:var(--text\/ink,#f5f5f5)]" />

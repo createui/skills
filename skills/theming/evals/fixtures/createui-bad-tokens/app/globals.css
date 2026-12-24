@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark, .dark *):not(:where(.dark .light, .dark .light *):not(:where(.dark .light .dark, .dark .light .dark *):not(:where(.dark .light .dark .light, .dark .light .dark .light *)))));
+
+:root,
+.light {
+  --color-banner: #fff7e6;
+  --color-panel: var(--color-blue-50);
+}
+
+.dark {
+  --color-banner: #3a2a00;
+  --color-glow: oklch(0.7 0.1 200);
+}
+
+.promo {
+  background: #ffffff;
+  border: 1px solid var(--color-stroke-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  .promo {
+    color: var(--color-body);
+  }
+}

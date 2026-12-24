@@ -51,6 +51,20 @@ export function checkInvariants(data) {
 const sources = await loadSources(fixtureDir)
 const small = buildTokens(sources, 'testref')
 
+test('scale tables: first definition wins, renamed utility colors only', () => {
+  assert.deepEqual(small.radius_steps, { sm: 4 })
+  assert.deepEqual(small.role_radius, { item: 8 })
+  assert.deepEqual(small.duration_ms, { base: 200 })
+  assert.deepEqual(small.utility_color_overrides, { 'border:light': 'stroke-light' })
+})
+
+test('scale tables: an empty group or two targets for one utility color is an error', () => {
+  const withCss = (globalsCss) => () => buildTokens({ ...sources, globalsCss }, 'testref')
+  assert.throws(withCss(''), /globals\.css/)
+  assert.throws(withCss(sources.globalsCss.replace(/@theme \{[\s\S]*?\}/, '')), /no radius_steps found/)
+  assert.throws(withCss(`${sources.globalsCss}\n@theme inline { --ring-color-light: var(--color-static); }`), /border:light points at both/)
+})
+
 test('small sources: invariants and deterministic output', async () => {
   checkInvariants(small)
   const again = buildTokens(await loadSources(fixtureDir), 'testref')

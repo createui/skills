@@ -1,0 +1,10 @@
+export default function Badge() {
+  return (
+    <div className="bg-[var(--bg\/primary-solid,#3f4fc4)] gap-[var(--spacing\/component\/xs,2px)] px-[var(--spacing\/component\/sm,8px)] rounded-[var(--radius\/indicator-20,12px)]">
+      <p className="text-[color:var(--text\/white,#ffffff)]">Badge</p>
+      <span className="bg-[var(--bg\/strong,#27272d)] text-[color:var(--text\/primary-base,#5165e7)] rounded-[var(--radius\/indicator-24,8px)]" />
+      <span className="text-[color:var(--text\/strongest,#09090c)] border-[var(--border\/primary,#c1cfff)]" />
+      <span className="border-[var(--border\/medium,#d4d4db)]" />
+    </div>
+  )
+}

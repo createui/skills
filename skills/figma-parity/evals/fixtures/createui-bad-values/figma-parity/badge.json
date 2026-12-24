@@ -1,0 +1,10 @@
+{
+  "component": "Badge",
+  "node": "https://www.figma.com/design/KEY/kit?node-id=1-2",
+  "mode": "light",
+  "code": [
+    "components/ui/badge.tsx"
+  ],
+  "context": "figma-parity/badge.context.txt",
+  "variables": "figma-parity/badge.variables.json"
+}

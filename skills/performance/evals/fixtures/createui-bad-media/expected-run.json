@@ -1,0 +1,14 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "performance/media-dimensions",
+    "performance/font-display",
+    "performance/font-preload",
+    "performance/layout-animation",
+    "performance/icon-import",
+    "performance/client-boundary"
+  ],
+  "files_scanned": 2,
+  "result": "fail",
+  "exit": 1
+}

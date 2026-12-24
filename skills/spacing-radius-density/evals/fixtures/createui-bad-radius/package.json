@@ -1,0 +1,8 @@
+{
+  "name": "createui-bad-radius",
+  "private": true,
+  "dependencies": {
+    "react": "19.0.0",
+    "@create-ui/assets": "1.0.0"
+  }
+}

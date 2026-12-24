@@ -1,0 +1,16 @@
+.drawer {
+  transition: width 300ms ease, top 300ms ease;
+}
+
+.card {
+  transition: all 200ms;
+}
+
+@keyframes open {
+  from { height: 0; }
+  to { height: var(--content-height); }
+}
+
+.accordion {
+  transition: grid-template-rows 200ms;
+}

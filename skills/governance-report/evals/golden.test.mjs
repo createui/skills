@@ -4,8 +4,17 @@ import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { test } from 'node:test'
+import { after, test } from 'node:test'
 import { fileURLToPath } from 'node:url'
+
+// Only the folders this file created; removed even when a test fails.
+const created = []
+const mkTmp = (prefix) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix))
+  created.push(dir)
+  return dir
+}
+after(() => created.forEach((dir) => fs.rmSync(dir, { recursive: true, force: true })))
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const skillDir = path.resolve(here, '..')
@@ -15,7 +24,7 @@ const fixturesDir = path.join(here, 'fixtures')
 const fixtures = fs.readdirSync(fixturesDir).sort()
 
 function copyFixture(name) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), `gr-${name}-`))
+  const dir = mkTmp(`gr-${name}-`)
   fs.cpSync(path.join(fixturesDir, name), dir, { recursive: true })
   return dir
 }
@@ -69,7 +78,7 @@ test('same input gives the same output, and only report files are added', () => 
 
 test('a symlinked report file is refused and bad arguments exit 2', () => {
   const root = copyFixture('mixed')
-  const outside = fs.mkdtempSync(path.join(os.tmpdir(), 'gr-outside-'))
+  const outside = mkTmp('gr-outside-')
   fs.symlinkSync(path.join(outside, 't'), path.join(root, '.design-review', 'report.md'))
   assert.equal(run(root).status, 2)
   assert.deepEqual(fs.readdirSync(outside), [])

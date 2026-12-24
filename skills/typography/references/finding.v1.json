@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "finding.v1.json",
+  "title": "Design review finding line and run header (v1)",
+  "description": "One JSON object per line. findings.jsonl holds $defs.finding; runs.jsonl holds $defs.run. shared/lib/finding.mjs is the executable form; tools/policy.test.mjs keeps both in step.",
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run", "skill", "rule", "status", "severity", "source", "file", "evidence", "ref", "adapter"],
+      "properties": {
+        "v": { "const": 1 },
+        "run": { "type": "string", "minLength": 1 },
+        "skill": { "type": "string", "minLength": 1 },
+        "rule": { "type": "string", "pattern": "^[a-z]+/[a-z0-9-]+$" },
+        "status": { "enum": ["fail", "exception"] },
+        "severity": { "enum": ["error", "warn", "info"] },
+        "source": { "enum": ["script", "model"] },
+        "file": { "type": "string", "minLength": 1 },
+        "line": { "type": "integer", "minimum": 1 },
+        "col": { "type": "integer", "minimum": 1 },
+        "evidence": { "type": "string", "maxLength": 200 },
+        "expected": { "type": "string", "maxLength": 200 },
+        "ref": { "type": "string", "pattern": "^(cui:[A-Za-z0-9._-]+|design-md:[A-Za-z0-9._-]+|wcag:\\d+\\.\\d+\\.\\d+|none)$" },
+        "adapter": { "enum": ["createui", "generic", "none"] },
+        "exception": {
+          "type": "object",
+          "required": ["code", "note"],
+          "additionalProperties": false,
+          "properties": {
+            "code": { "enum": ["third-party", "brand-asset", "data-viz", "generated", "legacy-migration"] },
+            "note": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "run": {
+      "type": "object",
+      "required": ["v", "run", "skill", "skill_version", "adapter", "started", "git_head", "dirty", "files_scanned", "rules_checked", "result", "exit"],
+      "properties": {
+        "v": { "const": 1 },
+        "run": { "type": "string" },
+        "skill": { "type": "string" },
+        "skill_version": { "type": "string" },
+        "adapter": { "enum": ["createui", "generic", "none"] },
+        "started": { "type": "string" },
+        "git_head": { "type": ["string", "null"] },
+        "dirty": { "type": ["boolean", "null"], "description": "null when it cannot be told without running git (scripts never run subprocesses)" },
+        "files_scanned": { "type": "integer", "minimum": 0 },
+        "rules_checked": { "type": "array", "items": { "type": "string" } },
+        "result": { "enum": ["pass", "warn", "fail", "skipped"] },
+        "exit": { "enum": [0, 1, 2, 3] }
+      }
+    }
+  }
+}

@@ -1,0 +1,8553 @@
+{
+ "v": 1,
+ "generated_from": {
+  "file": "apps/v4/registry/__reference__.json",
+  "ref": "v2.0.0-beta.7@339547e62",
+  "deprecations": [
+   "packages/createui/src/migrations/size-scale-map.ts",
+   "packages/createui/src/migrations/variant-map.ts",
+   "packages/createui/src/migrations/props-map.ts",
+   "apps/v4/registry/pro/ui/tabs.tsx",
+   "apps/v4/registry/pro/ui/tab-menu.tsx"
+  ],
+  "committed": "2026-12-22T14:07:59+03:00"
+ },
+ "count": 100,
+ "components": [
+  {
+   "name": "accordion",
+   "title": "Accordion",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Accordion",
+    "AccordionItem",
+    "AccordionTrigger",
+    "AccordionContent"
+   ],
+   "props": {
+    "Accordion": {
+     "appearance": [
+      "ghost-default",
+      "ghost-underline",
+      "ghost-rounded",
+      "outline-rounded",
+      "outline-sharp",
+      "filled-rounded"
+     ],
+     "size": [
+      "md",
+      "lg"
+     ],
+     "type": [
+      "single",
+      "multiple"
+     ]
+    }
+   }
+  },
+  {
+   "name": "alert-banner",
+   "title": "Alert Banner",
+   "tier": "pro",
+   "useFor": [
+    "page-level announcements",
+    "workspace status messages",
+    "cookie/consent bars",
+    "maintenance or outage notices"
+   ],
+   "aliases": [
+    "announcement bar",
+    "notification bar",
+    "system banner",
+    "promo bar"
+   ],
+   "exports": [
+    "AlertBanner",
+    "AlertBannerContent",
+    "AlertBannerHeading",
+    "AlertBannerIcon",
+    "AlertBannerDescription",
+    "AlertBannerActions",
+    "AlertBannerClose"
+   ],
+   "props": {
+    "AlertBanner": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "appearance": [
+      "default",
+      "solid",
+      "soft",
+      "inverse"
+     ],
+     "layout": [
+      "horizontal",
+      "vertical",
+      "auto"
+     ],
+     "size": [
+      "md",
+      "sm"
+     ]
+    }
+   },
+   "proValues": {
+    "AlertBanner": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "appearance": [
+      "default",
+      "solid",
+      "soft",
+      "inverse"
+     ],
+     "layout": [
+      "horizontal",
+      "vertical",
+      "auto"
+     ],
+     "size": [
+      "md",
+      "sm"
+     ]
+    }
+   }
+  },
+  {
+   "name": "app-store-badge",
+   "title": "App Store Badge",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "AppStoreBadge"
+   ],
+   "props": {
+    "AppStoreBadge": {
+     "variant": [
+      "black",
+      "white"
+     ],
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "brand": [
+      "app-store",
+      "google-play",
+      "galaxy-store",
+      "shopify-store",
+      "spotify",
+      "add-on",
+      "chrome-web-store",
+      "app-gallery",
+      "windows",
+      "amazon-store",
+      "microsoft",
+      "youtube-music"
+     ]
+    }
+   }
+  },
+  {
+   "name": "aspect-ratio",
+   "title": "Aspect Ratio",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "AspectRatio"
+   ],
+   "props": {}
+  },
+  {
+   "name": "avatar",
+   "title": "Avatar",
+   "tier": "free",
+   "useFor": [
+    "user identity",
+    "profile thumbnails",
+    "member lists"
+   ],
+   "aliases": [
+    "profile picture",
+    "user pic",
+    "profile image"
+   ],
+   "exports": [
+    "Avatar",
+    "AvatarImage",
+    "AvatarText",
+    "AvatarIcon",
+    "AvatarRing",
+    "AvatarBadge",
+    "AvatarBadgeText",
+    "AvatarBadgeIcon",
+    "AvatarBadgeFlag",
+    "AvatarBadgeLogo",
+    "AvatarBadgePolygon",
+    "AvatarBadgeStatus",
+    "AvatarGroup",
+    "AvatarGroupAction"
+   ],
+   "props": {
+    "Avatar": {
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "2xl"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ]
+    },
+    "AvatarRing": {
+     "variant": [
+      "full",
+      "progress",
+      "loading"
+     ],
+     "color": [
+      "strongest",
+      "static",
+      "error",
+      "success",
+      "info",
+      "away",
+      "linear-1",
+      "linear-2",
+      "linear-3"
+     ],
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "2xl"
+     ]
+    },
+    "AvatarBadge": {
+     "position": [
+      "top",
+      "bottom"
+     ]
+    },
+    "AvatarBadgeText": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "color": [
+      "rose",
+      "blue"
+     ]
+    },
+    "AvatarBadgeIcon": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ],
+     "color": [
+      "yellow",
+      "green",
+      "violet",
+      "blue",
+      "sky",
+      "red",
+      "amber",
+      "heavy",
+      "strongest",
+      "light",
+      "static-white"
+     ]
+    },
+    "AvatarBadgeFlag": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ]
+    },
+    "AvatarBadgeLogo": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ]
+    },
+    "AvatarBadgePolygon": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "color": [
+      "sky",
+      "yellow",
+      "neutral-100",
+      "neutral-700",
+      "light"
+     ]
+    },
+    "AvatarBadgeStatus": {
+     "variant": [
+      "invisible",
+      "online",
+      "busy",
+      "offline",
+      "away",
+      "do-not-disturb",
+      "recording",
+      "typing"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ]
+    },
+    "AvatarGroup": {
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "2xl"
+     ],
+     "ring": [
+      "white",
+      "black"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ]
+    },
+    "AvatarGroupAction": {
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "2xl"
+     ],
+     "shape": [
+      "circle",
+      "rounded"
+     ]
+    }
+   }
+  },
+  {
+   "name": "badge",
+   "title": "Badge",
+   "tier": "free",
+   "useFor": [
+    "status labels",
+    "counts",
+    "metadata tags"
+   ],
+   "aliases": [
+    "tag",
+    "pill",
+    "status pill"
+   ],
+   "exports": [
+    "Badge"
+   ],
+   "props": {
+    "Badge": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "verified",
+      "highlighted",
+      "away",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "outline",
+      "soft",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "breadcrumb",
+   "title": "Breadcrumb",
+   "tier": "tiered",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Breadcrumb",
+    "BreadcrumbEllipsis",
+    "BreadcrumbItem",
+    "BreadcrumbSeparator"
+   ],
+   "props": {
+    "Breadcrumb": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "solid",
+      "outline",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "separator": [
+      "chevron",
+      "slash",
+      "dot"
+     ]
+    },
+    "BreadcrumbEllipsis": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "solid",
+      "outline",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "BreadcrumbItem": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "solid",
+      "outline",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "BreadcrumbSeparator": {
+     "variant": [
+      "chevron",
+      "slash",
+      "dot"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "button",
+   "title": "Button",
+   "tier": "free",
+   "useFor": [
+    "primary actions",
+    "form submit",
+    "navigation triggers"
+   ],
+   "aliases": [
+    "cta",
+    "action button"
+   ],
+   "exports": [
+    "Button",
+    "ButtonLabel"
+   ],
+   "props": {
+    "Button": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "outline",
+      "ghost",
+      "soft"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ButtonLabel": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "button-group",
+   "title": "Button Group",
+   "tier": "tiered",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "ButtonGroup",
+    "ButtonGroupItem"
+   ],
+   "props": {
+    "ButtonGroup": {
+     "variant": [
+      "primary",
+      "neutral",
+      "soft"
+     ],
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ]
+    },
+    "ButtonGroupItem": {
+     "variant": [
+      "primary",
+      "neutral",
+      "soft"
+     ],
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ]
+    }
+   },
+   "proValues": {
+    "ButtonGroup": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ]
+    },
+    "ButtonGroupItem": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ]
+    }
+   }
+  },
+  {
+   "name": "calendar",
+   "title": "Calendar",
+   "tier": "pro",
+   "useFor": [
+    "picking a date",
+    "picking a date range",
+    "booking and availability screens",
+    "report date filters"
+   ],
+   "aliases": [
+    "date range picker",
+    "day picker"
+   ],
+   "exports": [
+    "Calendar",
+    "CalendarActions",
+    "CalendarBody",
+    "CalendarDay",
+    "CalendarFooter",
+    "CalendarGrid",
+    "CalendarHeader",
+    "CalendarHeading",
+    "CalendarMonth",
+    "CalendarMonths",
+    "CalendarMonthYear",
+    "CalendarMonthYearTrigger",
+    "CalendarNavButton",
+    "CalendarPanel",
+    "CalendarPickerGrid",
+    "CalendarPreset",
+    "CalendarPresets",
+    "CalendarTodayLink"
+   ],
+   "props": {
+    "Calendar": {
+     "size": [
+      "md",
+      "sm"
+     ],
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "headerVariant": [
+      "single",
+      "multiple",
+      "plain"
+     ],
+     "outsideMonth": [
+      "muted",
+      "hidden"
+     ]
+    },
+    "CalendarMonthYearTrigger": {
+     "scope": [
+      "month",
+      "year",
+      "both"
+     ]
+    },
+    "CalendarNavButton": {
+     "slot": [
+      "previous",
+      "next"
+     ]
+    },
+    "CalendarPickerGrid": {
+     "scope": [
+      "month",
+      "year"
+     ]
+    }
+   },
+   "proValues": {
+    "Calendar": {
+     "size": [
+      "md",
+      "sm"
+     ],
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "headerVariant": [
+      "single",
+      "multiple",
+      "plain"
+     ],
+     "outsideMonth": [
+      "muted",
+      "hidden"
+     ]
+    },
+    "CalendarMonthYearTrigger": {
+     "scope": [
+      "month",
+      "year",
+      "both"
+     ]
+    },
+    "CalendarNavButton": {
+     "slot": [
+      "previous",
+      "next"
+     ]
+    },
+    "CalendarPickerGrid": {
+     "scope": [
+      "month",
+      "year"
+     ]
+    }
+   }
+  },
+  {
+   "name": "card",
+   "title": "Card",
+   "tier": "free",
+   "useFor": [
+    "dashboard tiles",
+    "settings groups",
+    "listing items",
+    "stat cards",
+    "project cards"
+   ],
+   "aliases": [
+    "panel",
+    "tile",
+    "surface",
+    "box"
+   ],
+   "exports": [
+    "Card",
+    "CardContent",
+    "CardDescription",
+    "CardFooter",
+    "CardHeader",
+    "CardMedia",
+    "CardPanel",
+    "CardTitle"
+   ],
+   "props": {
+    "Card": {
+     "appearance": [
+      "outline",
+      "soft",
+      "layered",
+      "ghost"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chain-of-thought",
+   "title": "Chain Of Thought",
+   "tier": "pro",
+   "useFor": [
+    "model reasoning inside an assistant message",
+    "agent run traces",
+    "research or search steps",
+    "multi-stage progress while an answer streams"
+   ],
+   "aliases": [
+    "reasoning",
+    "thinking",
+    "chain of thought",
+    "agent trace",
+    "thought process",
+    "reasoning steps"
+   ],
+   "exports": [
+    "ChainOfThought",
+    "ChainOfThoughtContent",
+    "ChainOfThoughtStep",
+    "ChainOfThoughtSteps",
+    "ChainOfThoughtTrigger"
+   ],
+   "props": {
+    "ChainOfThought": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "ChainOfThoughtStep": {
+     "status": [
+      "pending",
+      "active",
+      "complete",
+      "error"
+     ]
+    }
+   },
+   "proValues": {
+    "ChainOfThought": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "ChainOfThoughtStep": {
+     "status": [
+      "pending",
+      "active",
+      "complete",
+      "error"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-attachment",
+   "title": "Chat Attachment",
+   "tier": "pro",
+   "useFor": [
+    "attachment rows in a chat composer",
+    "files above a user message or inside an assistant reply",
+    "upload progress and failure on attached files",
+    "picking",
+    "dropping and pasting files into a prompt"
+   ],
+   "aliases": [
+    "attachment",
+    "attached file",
+    "file preview",
+    "upload tile",
+    "composer attachments",
+    "paperclip attach"
+   ],
+   "exports": [
+    "ChatAttachment",
+    "ChatAttachmentRoot",
+    "ChatAttachmentPreview",
+    "ChatAttachmentIcon",
+    "ChatAttachmentInfo",
+    "ChatAttachmentName",
+    "ChatAttachmentMeta",
+    "ChatAttachmentRemove",
+    "ChatAttachmentGroup",
+    "ChatAttachmentInput",
+    "ChatAttachmentInputRoot",
+    "ChatAttachmentInputTrigger",
+    "ChatAttachmentInputDropzone"
+   ],
+   "props": {
+    "ChatAttachment": {
+     "mediaType": [
+      "image",
+      "video",
+      "file"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "status": [
+      "idle",
+      "uploading",
+      "error"
+     ]
+    },
+    "ChatAttachmentRoot": {
+     "mediaType": [
+      "image",
+      "video",
+      "file"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "status": [
+      "idle",
+      "uploading",
+      "error"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatAttachment": {
+     "mediaType": [
+      "image",
+      "video",
+      "file"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "status": [
+      "idle",
+      "uploading",
+      "error"
+     ]
+    },
+    "ChatAttachmentRoot": {
+     "mediaType": [
+      "image",
+      "video",
+      "file"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "status": [
+      "idle",
+      "uploading",
+      "error"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-conversation",
+   "title": "Chat Conversation",
+   "tier": "pro",
+   "useFor": [
+    "the scrolling message list of an AI chat or support chat",
+    "following a streaming reply without hijacking the reader",
+    "jump-to-latest button over a long thread"
+   ],
+   "aliases": [
+    "chat log",
+    "message list",
+    "chat scroll container",
+    "stick to bottom",
+    "auto scroll",
+    "conversation view"
+   ],
+   "exports": [
+    "ChatConversation",
+    "ChatConversationContent",
+    "ChatConversationScrollButton"
+   ],
+   "props": {
+    "ChatConversation": {
+     "initial": [
+      "smooth",
+      "instant"
+     ],
+     "resize": [
+      "smooth",
+      "instant"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatConversation": {
+     "initial": [
+      "smooth",
+      "instant"
+     ],
+     "resize": [
+      "smooth",
+      "instant"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-list-view",
+   "title": "Chat List View",
+   "tier": "pro",
+   "useFor": [
+    "AI assistant chat history sidebars",
+    "support inbox conversation columns",
+    "recent chats panels",
+    "thread pickers with rename and delete actions"
+   ],
+   "aliases": [
+    "chat history",
+    "thread list",
+    "conversation list",
+    "recent chats",
+    "conversation switcher"
+   ],
+   "exports": [
+    "ChatListView",
+    "ChatListViewRoot",
+    "ChatListViewItem",
+    "ChatListViewItemButton",
+    "ChatListViewIcon",
+    "ChatListViewItemContent",
+    "ChatListViewTitle",
+    "ChatListViewPreview",
+    "ChatListViewMeta",
+    "ChatListViewActions"
+   ],
+   "props": {
+    "ChatListView": {
+     "size": [
+      "md",
+      "sm"
+     ]
+    },
+    "ChatListViewRoot": {
+     "size": [
+      "md",
+      "sm"
+     ]
+    },
+    "ChatListViewActions": {
+     "reveal": [
+      "hover",
+      "always"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatListView": {
+     "size": [
+      "md",
+      "sm"
+     ]
+    },
+    "ChatListViewRoot": {
+     "size": [
+      "md",
+      "sm"
+     ]
+    },
+    "ChatListViewActions": {
+     "reveal": [
+      "hover",
+      "always"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-loader",
+   "title": "Chat Loader",
+   "tier": "pro",
+   "useFor": [
+    "assistant is typing cue",
+    "placeholder while a long answer is generated",
+    "spinner next to a tool call or search step",
+    "dots trailing streamed text"
+   ],
+   "aliases": [
+    "typing indicator",
+    "typing dots",
+    "ai loader",
+    "thinking indicator"
+   ],
+   "exports": [
+    "ChatLoader",
+    "ChatLoaderDots",
+    "ChatLoaderPulse",
+    "ChatLoaderSpinner",
+    "ChatLoaderSkeleton",
+    "ChatLoaderSkeletonAvatar",
+    "ChatLoaderSkeletonBlock",
+    "ChatLoaderSkeletonLine",
+    "ChatLoaderOrb",
+    "ChatLoaderWave",
+    "ChatLoaderSparkle",
+    "ChatLoaderCaret",
+    "ChatLoaderThinking",
+    "ChatLoaderLine",
+    "ChatLoaderGrid",
+    "ChatLoaderOrbit"
+   ],
+   "props": {
+    "ChatLoader": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderDots": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderPulse": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSpinner": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSkeleton": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSkeletonAvatar": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSkeletonLine": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderOrb": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderWave": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSparkle": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderCaret": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderThinking": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderLine": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderGrid": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderOrbit": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatLoader": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderDots": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderPulse": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSpinner": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSkeleton": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSkeletonAvatar": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSkeletonLine": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderOrb": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderWave": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderSparkle": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderCaret": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderThinking": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderLine": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderGrid": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ChatLoaderOrbit": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-message",
+   "title": "Chat Message",
+   "tier": "pro",
+   "useFor": [
+    "assistant and user turns in AI chat threads",
+    "rendering markdown answers next to an assistant avatar",
+    "user messages with attached images or files"
+   ],
+   "aliases": [
+    "message",
+    "chat bubble",
+    "message bubble",
+    "assistant message",
+    "user message",
+    "chat turn"
+   ],
+   "exports": [
+    "ChatMessage",
+    "ChatMessageAssistant",
+    "ChatMessageAvatar",
+    "ChatMessageBody",
+    "ChatMessageBubble",
+    "ChatMessageContent",
+    "ChatMessageLoader",
+    "ChatMessageMedia",
+    "ChatMessageRoot",
+    "ChatMessageUser"
+   ],
+   "props": {
+    "ChatMessage": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    },
+    "ChatMessageAssistant": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    },
+    "ChatMessageRoot": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    },
+    "ChatMessageUser": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatMessage": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    },
+    "ChatMessageAssistant": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    },
+    "ChatMessageRoot": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    },
+    "ChatMessageUser": {
+     "from": [
+      "assistant",
+      "user"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-message-actions",
+   "title": "Chat Message Actions",
+   "tier": "pro",
+   "useFor": [
+    "copy rate and regenerate controls under AI responses",
+    "copy and edit controls under user messages",
+    "overflow menus for message-level actions"
+   ],
+   "aliases": [
+    "message actions",
+    "chat actions",
+    "response actions",
+    "copy response",
+    "feedback buttons",
+    "thumbs up down"
+   ],
+   "exports": [
+    "ChatMessageAction",
+    "ChatMessageActions",
+    "ChatMessageActionsCopy",
+    "ChatMessageActionsFeedback",
+    "ChatMessageActionsMenu",
+    "ChatMessageActionsRegenerate",
+    "ChatMessageActionsRoot",
+    "ChatMessageActionsThumbsDown",
+    "ChatMessageActionsThumbsUp"
+   ],
+   "props": {
+    "ChatMessageAction": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActions": {
+     "reveal": [
+      "hover",
+      "always"
+     ]
+    },
+    "ChatMessageActionsCopy": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsMenu": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsRegenerate": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsRoot": {
+     "reveal": [
+      "hover",
+      "always"
+     ]
+    },
+    "ChatMessageActionsThumbsDown": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsThumbsUp": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatMessageAction": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActions": {
+     "reveal": [
+      "hover",
+      "always"
+     ]
+    },
+    "ChatMessageActionsCopy": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsMenu": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsRegenerate": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsRoot": {
+     "reveal": [
+      "hover",
+      "always"
+     ]
+    },
+    "ChatMessageActionsThumbsDown": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "ChatMessageActionsThumbsUp": {
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-source",
+   "title": "Chat Source",
+   "tier": "pro",
+   "useFor": [
+    "inline citations inside assistant answers",
+    "numbered footnote references",
+    "retrieved document references in RAG answers",
+    "a collapsed list of every source behind one answer"
+   ],
+   "aliases": [
+    "citation",
+    "source pill",
+    "reference",
+    "footnote",
+    "sources list",
+    "citation marker"
+   ],
+   "exports": [
+    "ChatSource",
+    "ChatSourceDocumentIcon",
+    "ChatSourceIcon",
+    "ChatSourcePreview",
+    "ChatSourceRoot",
+    "ChatSources",
+    "ChatSourcesContent",
+    "ChatSourcesList",
+    "ChatSourcesRoot",
+    "ChatSourcesTrigger",
+    "ChatSourceTitle",
+    "ChatSourceTrigger"
+   ],
+   "props": {
+    "ChatSource": {
+     "sourceType": [
+      "url",
+      "document"
+     ]
+    },
+    "ChatSourceRoot": {
+     "sourceType": [
+      "url",
+      "document"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatSource": {
+     "sourceType": [
+      "url",
+      "document"
+     ]
+    },
+    "ChatSourceRoot": {
+     "sourceType": [
+      "url",
+      "document"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chat-tool",
+   "title": "Chat Tool",
+   "tier": "pro",
+   "useFor": [
+    "tool and function calls inside assistant messages",
+    "human-in-the-loop approval before an agent runs an action",
+    "showing streamed tool input and the JSON result",
+    "collapsing a batch of parallel tool calls"
+   ],
+   "aliases": [
+    "tool call",
+    "function call",
+    "tool invocation",
+    "agent action",
+    "tool result"
+   ],
+   "exports": [
+    "ChatTool",
+    "ChatToolApproval",
+    "ChatToolApprovalActions",
+    "ChatToolApprove",
+    "ChatToolArgs",
+    "ChatToolContent",
+    "ChatToolDenied",
+    "ChatToolError",
+    "ChatToolGroup",
+    "ChatToolGroupContent",
+    "ChatToolGroupRoot",
+    "ChatToolGroupTrigger",
+    "ChatToolMeta",
+    "ChatToolReject",
+    "ChatToolResult",
+    "ChatToolRoot",
+    "ChatToolStatusIcon",
+    "ChatToolTrigger"
+   ],
+   "props": {
+    "ChatTool": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "state": [
+      "input-streaming",
+      "input-available",
+      "approval-requested",
+      "approval-responded",
+      "output-available",
+      "output-error",
+      "output-denied"
+     ]
+    },
+    "ChatToolGroup": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "ChatToolGroupRoot": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "ChatToolRoot": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "state": [
+      "input-streaming",
+      "input-available",
+      "approval-requested",
+      "approval-responded",
+      "output-available",
+      "output-error",
+      "output-denied"
+     ]
+    }
+   },
+   "proValues": {
+    "ChatTool": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "state": [
+      "input-streaming",
+      "input-available",
+      "approval-requested",
+      "approval-responded",
+      "output-available",
+      "output-error",
+      "output-denied"
+     ]
+    },
+    "ChatToolGroup": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "ChatToolGroupRoot": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "ChatToolRoot": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "state": [
+      "input-streaming",
+      "input-available",
+      "approval-requested",
+      "approval-responded",
+      "output-available",
+      "output-error",
+      "output-denied"
+     ]
+    }
+   }
+  },
+  {
+   "name": "checkbox",
+   "title": "Checkbox",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Checkbox"
+   ],
+   "props": {
+    "Checkbox": {
+     "variant": [
+      "primary",
+      "neutral",
+      "on-color",
+      "danger",
+      "success",
+      "info"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "checkbox-group",
+   "title": "Checkbox Group",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "CheckboxGroup"
+   ],
+   "props": {
+    "CheckboxGroup": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "placement": [
+      "start",
+      "end"
+     ]
+    }
+   }
+  },
+  {
+   "name": "chip",
+   "title": "Chip",
+   "tier": "free",
+   "useFor": [
+    "removable tags",
+    "filter pills",
+    "selected tokens"
+   ],
+   "aliases": [
+    "removable tag",
+    "dismissible tag",
+    "deletable tag",
+    "filter tag",
+    "token"
+   ],
+   "exports": [
+    "Chip"
+   ],
+   "props": {
+    "Chip": {
+     "variant": [
+      "neutral",
+      "info",
+      "danger",
+      "success"
+     ],
+     "appearance": [
+      "outline",
+      "soft"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "close-button",
+   "title": "Close Button",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "CloseButton"
+   ],
+   "props": {
+    "CloseButton": {
+     "variant": [
+      "neutral",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "outline",
+      "ghost",
+      "soft"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "2xl"
+     ],
+     "scope": [
+      "theme",
+      "inverse"
+     ]
+    }
+   }
+  },
+  {
+   "name": "code-block",
+   "title": "Code Block",
+   "tier": "free",
+   "useFor": [
+    "a code sample with a title and a copy button",
+    "install commands with npm/pnpm/yarn/bun tabs",
+    "a compact code box in docs or chat",
+    "a one-line command in a framed box"
+   ],
+   "aliases": [
+    "code frame",
+    "code box",
+    "code viewer",
+    "npm pnpm yarn bun switcher",
+    "terminal block",
+    "code sample"
+   ],
+   "exports": [
+    "CodeBlock"
+   ],
+   "props": {
+    "CodeBlock": {
+     "layout": [
+      "full",
+      "compact",
+      "terminal",
+      "minimal"
+     ]
+    }
+   }
+  },
+  {
+   "name": "code-snippet",
+   "title": "Code Snippet",
+   "tier": "free",
+   "useFor": [
+    "install and CLI commands in docs and onboarding",
+    "a one-line command with a copy button",
+    "empty states that tell the reader what to run"
+   ],
+   "aliases": [
+    "copy to clipboard",
+    "install line",
+    "terminal line",
+    "shell line",
+    "one-liner",
+    "copyable code"
+   ],
+   "exports": [
+    "CodeSnippet"
+   ],
+   "props": {
+    "CodeSnippet": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "prefix": [
+      "string",
+      "false"
+     ]
+    }
+   }
+  },
+  {
+   "name": "collapsible",
+   "title": "Collapsible",
+   "tier": "free",
+   "useFor": [
+    "show more lists",
+    "advanced settings",
+    "one optional section"
+   ],
+   "aliases": [
+    "disclosure",
+    "show more",
+    "expandable section",
+    "expander"
+   ],
+   "exports": [
+    "Collapsible",
+    "CollapsibleContent",
+    "CollapsibleIndicator",
+    "CollapsibleTrigger"
+   ],
+   "props": {}
+  },
+  {
+   "name": "combobox",
+   "title": "Combobox",
+   "tier": "free",
+   "useFor": [
+    "filtering a long option list by typing",
+    "picking one value",
+    "accepting off-list custom values"
+   ],
+   "aliases": [
+    "autocomplete",
+    "typeahead",
+    "type-to-filter picker"
+   ],
+   "exports": [
+    "Combobox",
+    "ComboboxProvider",
+    "ComboboxInput",
+    "ComboboxContent",
+    "ComboboxGroup",
+    "ComboboxLabel",
+    "ComboboxItem",
+    "ComboboxSeparator"
+   ],
+   "props": {
+    "Combobox": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    },
+    "ComboboxProvider": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    }
+   }
+  },
+  {
+   "name": "command",
+   "title": "Command",
+   "tier": "pro",
+   "useFor": [
+    "command palette",
+    "quick actions",
+    "searchable menus"
+   ],
+   "aliases": [
+    "command palette",
+    "command menu",
+    "cmdk",
+    "fuzzy finder",
+    "action search"
+   ],
+   "exports": [
+    "Command",
+    "CommandTrigger",
+    "CommandClose",
+    "CommandContent",
+    "CommandMain",
+    "CommandInput",
+    "CommandList",
+    "CommandEmpty",
+    "CommandGroup",
+    "CommandItem",
+    "CommandItemIcon",
+    "CommandItemContent",
+    "CommandItemTitle",
+    "CommandItemSecondary",
+    "CommandItemDescription",
+    "CommandItemMeta",
+    "CommandItemChevron",
+    "CommandItemLink",
+    "CommandSeparator",
+    "CommandShortcut",
+    "CommandKbd",
+    "CommandFooter",
+    "CommandFooterItem"
+   ],
+   "props": {
+    "Command": {
+     "size": [
+      "md",
+      "lg"
+     ],
+     "backdrop": [
+      "opaque",
+      "blur",
+      "transparent"
+     ]
+    }
+   },
+   "proValues": {
+    "Command": {
+     "size": [
+      "md",
+      "lg"
+     ],
+     "backdrop": [
+      "opaque",
+      "blur",
+      "transparent"
+     ]
+    }
+   }
+  },
+  {
+   "name": "context-menu",
+   "title": "Context Menu",
+   "tier": "free",
+   "useFor": [
+    "row actions",
+    "canvas commands",
+    "editor shortcuts"
+   ],
+   "aliases": [
+    "right-click menu",
+    "contextual menu"
+   ],
+   "exports": [
+    "ContextMenu",
+    "ContextMenuTrigger",
+    "ContextMenuPopover",
+    "ContextMenuMenu"
+   ],
+   "props": {
+    "ContextMenu": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "country-flag",
+   "title": "Country Flag",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "CountryFlag",
+    "CurrencyFlag",
+    "FlagFallback"
+   ],
+   "props": {}
+  },
+  {
+   "name": "credit-card-input",
+   "title": "Credit Card Input",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "CreditCardInput"
+   ],
+   "props": {
+    "CreditCardInput": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "date-input",
+   "title": "Date Input",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "DateInput"
+   ],
+   "props": {
+    "DateInput": {
+     "order": [
+      "DMY",
+      "MDY",
+      "YMD"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "date-picker",
+   "title": "Date Picker",
+   "tier": "pro",
+   "useFor": [
+    "a form field that opens a calendar to pick a date",
+    "a date range filter trigger",
+    "replacing a typed date field with a click-to-pick control"
+   ],
+   "aliases": [
+    "datepicker"
+   ],
+   "exports": [
+    "DatePicker",
+    "DatePickerClose",
+    "DatePickerContent",
+    "DatePickerTrigger"
+   ],
+   "props": {
+    "DatePicker": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "DatePickerTrigger": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "DatePicker": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "DatePickerTrigger": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "direction",
+   "title": "Direction",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "DirectionProvider"
+   ],
+   "props": {
+    "DirectionProvider": {
+     "dir": [
+      "ltr",
+      "rtl"
+     ]
+    }
+   }
+  },
+  {
+   "name": "drawer",
+   "title": "Drawer",
+   "tier": "free",
+   "useFor": [
+    "filters",
+    "record details",
+    "short edit forms",
+    "mobile navigation",
+    "activity feeds"
+   ],
+   "aliases": [
+    "sheet",
+    "side sheet",
+    "bottom sheet",
+    "slide-over",
+    "off-canvas",
+    "side panel overlay"
+   ],
+   "exports": [
+    "Drawer",
+    "DrawerBody",
+    "DrawerClose",
+    "DrawerContent",
+    "DrawerDescription",
+    "DrawerFooter",
+    "DrawerHeader",
+    "DrawerOverlay",
+    "DrawerPortal",
+    "DrawerTitle",
+    "DrawerTrigger"
+   ],
+   "props": {
+    "Drawer": {
+     "side": [
+      "start",
+      "end",
+      "top",
+      "bottom"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "appearance": [
+      "floating",
+      "attached"
+     ]
+    }
+   }
+  },
+  {
+   "name": "dropdown-menu",
+   "title": "Dropdown Menu",
+   "tier": "free",
+   "useFor": [
+    "action menus",
+    "overflow actions",
+    "contextual options"
+   ],
+   "aliases": [
+    "menu",
+    "actions menu",
+    "overflow menu"
+   ],
+   "exports": [
+    "Dropdown",
+    "DropdownPopover",
+    "DropdownMenu",
+    "DropdownSub",
+    "DropdownSection",
+    "DropdownHeader",
+    "DropdownMisc",
+    "DropdownSearch",
+    "DropdownSeparator",
+    "DropdownItem",
+    "DropdownItemBody",
+    "DropdownItemContainer",
+    "DropdownItemLabel",
+    "DropdownItemDescription",
+    "DropdownItemContent",
+    "DropdownItemIndicator",
+    "DropdownFooter"
+   ],
+   "props": {
+    "Dropdown": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "DropdownMenu": {
+     "selectionMode": [
+      "none",
+      "single",
+      "multiple"
+     ]
+    },
+    "DropdownItem": {
+     "variant": [
+      "default",
+      "danger"
+     ]
+    }
+   }
+  },
+  {
+   "name": "dropzone",
+   "title": "Dropzone",
+   "tier": "free",
+   "useFor": [
+    "attachment inputs",
+    "image and avatar pickers",
+    "import flows"
+   ],
+   "aliases": [
+    "file picker",
+    "upload area",
+    "attachment area",
+    "file drop"
+   ],
+   "exports": [
+    "Dropzone",
+    "DropzoneIcon",
+    "DropzoneTitle",
+    "DropzoneDescription",
+    "DropzoneHeader",
+    "DropzoneHeading",
+    "DropzoneSeparator",
+    "DropzoneTrigger"
+   ],
+   "props": {
+    "Dropzone": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "empty-state",
+   "title": "Empty State",
+   "tier": "free",
+   "useFor": [
+    "empty lists",
+    "no search results",
+    "first-run screens",
+    "failed loads with a retry"
+   ],
+   "aliases": [
+    "blank slate",
+    "zero state",
+    "no results",
+    "no data"
+   ],
+   "exports": [
+    "EmptyState",
+    "EmptyStateActions",
+    "EmptyStateDescription",
+    "EmptyStateIcon",
+    "EmptyStateTitle"
+   ],
+   "props": {
+    "EmptyState": {
+     "appearance": [
+      "plain",
+      "dashed",
+      "soft"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "EmptyStateIcon": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ]
+    }
+   }
+  },
+  {
+   "name": "fab-button",
+   "title": "FAB Button",
+   "tier": "pro",
+   "useFor": [
+    "primary screen action",
+    "compose/create shortcut",
+    "mobile action menu",
+    "quick-action speed dial"
+   ],
+   "aliases": [
+    "fab",
+    "speed dial",
+    "floating action",
+    "quick actions"
+   ],
+   "exports": [
+    "FabButton",
+    "FabGroup",
+    "FabGroupItem",
+    "FabGroupList",
+    "FabGroupTrigger"
+   ],
+   "props": {
+    "FabButton": {
+     "variant": [
+      "primary",
+      "neutral",
+      "on-color"
+     ],
+     "appearance": [
+      "default",
+      "soft"
+     ],
+     "size": [
+      "md",
+      "lg"
+     ],
+     "scope": [
+      "theme",
+      "inverse"
+     ]
+    },
+    "FabGroup": {
+     "variant": [
+      "primary",
+      "neutral",
+      "on-color"
+     ],
+     "scope": [
+      "theme",
+      "inverse"
+     ],
+     "appearance": [
+      "default",
+      "soft"
+     ],
+     "size": [
+      "md",
+      "lg"
+     ],
+     "placement": [
+      "center",
+      "start",
+      "end",
+      "vertical"
+     ]
+    }
+   },
+   "proValues": {
+    "FabButton": {
+     "variant": [
+      "primary",
+      "neutral",
+      "on-color"
+     ],
+     "appearance": [
+      "default",
+      "soft"
+     ],
+     "size": [
+      "md",
+      "lg"
+     ],
+     "scope": [
+      "theme",
+      "inverse"
+     ]
+    },
+    "FabGroup": {
+     "variant": [
+      "primary",
+      "neutral",
+      "on-color"
+     ],
+     "scope": [
+      "theme",
+      "inverse"
+     ],
+     "appearance": [
+      "default",
+      "soft"
+     ],
+     "size": [
+      "md",
+      "lg"
+     ],
+     "placement": [
+      "center",
+      "start",
+      "end",
+      "vertical"
+     ]
+    }
+   }
+  },
+  {
+   "name": "featured-icon",
+   "title": "Featured Icon",
+   "tier": "tiered",
+   "useFor": [
+    "modal headers",
+    "empty states",
+    "feature rows",
+    "rich list item icons"
+   ],
+   "aliases": [
+    "icon box",
+    "icon wrapper",
+    "icon container",
+    "featured icon"
+   ],
+   "exports": [
+    "FeaturedIcon"
+   ],
+   "props": {
+    "FeaturedIcon": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "appearance": [
+      "solid",
+      "soft",
+      "neutral",
+      "outline"
+     ],
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl"
+     ],
+     "type": [
+      "stylish",
+      "plain"
+     ]
+    }
+   },
+   "proValues": {
+    "FeaturedIcon": {
+     "type": [
+      "stylish",
+      "plain"
+     ]
+    }
+   }
+  },
+  {
+   "name": "field",
+   "title": "Field",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Field",
+    "FieldLabel",
+    "FieldTitle",
+    "FieldContent",
+    "FieldDescription",
+    "FieldError",
+    "FieldFooter",
+    "FieldGroup",
+    "FieldHelper",
+    "FieldLegend",
+    "FieldSeparator",
+    "FieldSet"
+   ],
+   "props": {
+    "Field": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "orientation": [
+      "vertical",
+      "horizontal",
+      "responsive"
+     ]
+    },
+    "FieldTitle": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "FieldDescription": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "FieldError": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "FieldFooter": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "FieldHelper": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "tone": [
+      "neutral",
+      "error"
+     ]
+    },
+    "FieldLegend": {
+     "variant": [
+      "legend",
+      "label"
+     ]
+    }
+   }
+  },
+  {
+   "name": "file-format",
+   "title": "File Format",
+   "tier": "pro",
+   "useFor": [
+    "file list rows",
+    "upload queue items",
+    "attachment chips",
+    "download cards"
+   ],
+   "aliases": [
+    "file type icon",
+    "file icon",
+    "filetype glyph",
+    "document icon",
+    "mime type icon"
+   ],
+   "exports": [
+    "FileFormat"
+   ],
+   "props": {
+    "FileFormat": {
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "variant": [
+      "colorful-solid",
+      "colorful-soft",
+      "neutral-solid",
+      "neutral-soft"
+     ]
+    }
+   },
+   "proValues": {
+    "FileFormat": {
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "variant": [
+      "colorful-solid",
+      "colorful-soft",
+      "neutral-solid",
+      "neutral-soft"
+     ]
+    }
+   }
+  },
+  {
+   "name": "file-upload",
+   "title": "File Upload",
+   "tier": "pro",
+   "useFor": [
+    "document uploads",
+    "image and media uploads",
+    "attachment fields"
+   ],
+   "aliases": [
+    "attachment upload",
+    "drag and drop upload",
+    "uploader"
+   ],
+   "exports": [
+    "FileUpload",
+    "FileUploadList",
+    "FileUploadItem",
+    "FileUploadItemBackground",
+    "FileUploadItemMain",
+    "FileUploadItemIcon",
+    "FileUploadItemContent",
+    "FileUploadItemHeader",
+    "FileUploadItemName",
+    "FileUploadItemActions",
+    "FileUploadItemFooter",
+    "FileUploadItemStatus",
+    "FileUploadItemMeta",
+    "FileUploadItemProgress"
+   ],
+   "props": {
+    "FileUpload": {
+     "size": [
+      "sm",
+      "lg"
+     ]
+    },
+    "FileUploadItem": {
+     "status": [
+      "queued",
+      "uploading",
+      "paused",
+      "completed",
+      "error"
+     ],
+     "size": [
+      "sm",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "FileUpload": {
+     "size": [
+      "sm",
+      "lg"
+     ]
+    },
+    "FileUploadItem": {
+     "status": [
+      "queued",
+      "uploading",
+      "paused",
+      "completed",
+      "error"
+     ],
+     "size": [
+      "sm",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "filter-bar",
+   "title": "Filter Bar",
+   "tier": "pro",
+   "useFor": [
+    "table toolbars",
+    "list filtering",
+    "view switching",
+    "search + filter rows",
+    "bulk selection actions"
+   ],
+   "aliases": [
+    "toolbar",
+    "list toolbar",
+    "filter toolbar",
+    "search and filter bar",
+    "bulk action bar"
+   ],
+   "exports": [
+    "FilterBar",
+    "FilterBarAction",
+    "FilterBarActions",
+    "FilterBarButton",
+    "FilterBarButtons",
+    "FilterBarCheckbox",
+    "FilterBarChip",
+    "FilterBarClear",
+    "FilterBarGroup",
+    "FilterBarResult",
+    "FilterBarResultLabel",
+    "FilterBarSearch",
+    "FilterBarSegment",
+    "FilterBarSegmented",
+    "FilterBarSelect",
+    "FilterBarSeparator",
+    "FilterBarTab",
+    "FilterBarTabs"
+   ],
+   "props": {
+    "FilterBar": {
+     "layout": [
+      "segmented",
+      "tabs",
+      "search",
+      "selected"
+     ],
+     "size": [
+      "md",
+      "sm"
+     ]
+    },
+    "FilterBarAction": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarButtons": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarCheckbox": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarChip": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarClear": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarResult": {
+     "appearance": [
+      "filled",
+      "ghost"
+     ]
+    },
+    "FilterBarSearch": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarSegmented": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarSelect": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarSeparator": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarTabs": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    }
+   },
+   "proValues": {
+    "FilterBar": {
+     "layout": [
+      "segmented",
+      "tabs",
+      "search",
+      "selected"
+     ],
+     "size": [
+      "md",
+      "sm"
+     ]
+    },
+    "FilterBarAction": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarButtons": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarCheckbox": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarChip": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarClear": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarResult": {
+     "appearance": [
+      "filled",
+      "ghost"
+     ]
+    },
+    "FilterBarSearch": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarSegmented": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarSelect": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarSeparator": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "FilterBarTabs": {
+     "size": [
+      "sm",
+      "md"
+     ]
+    }
+   }
+  },
+  {
+   "name": "hover-card",
+   "title": "Hover Card",
+   "tier": "pro",
+   "useFor": [
+    "profile previews on @mentions",
+    "link and repository previews",
+    "glossary terms"
+   ],
+   "aliases": [
+    "link preview",
+    "profile preview",
+    "hovercard"
+   ],
+   "exports": [
+    "HoverCard",
+    "HoverCardContent",
+    "HoverCardTrigger"
+   ],
+   "props": {
+    "HoverCardContent": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "HoverCardContent": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "info-tooltip",
+   "title": "Info Tooltip",
+   "tier": "pro",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "InfoTooltip",
+    "InfoTooltipContent",
+    "InfoTooltipProvider",
+    "InfoTooltipTrigger"
+   ],
+   "props": {
+    "InfoTooltip": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ]
+    },
+    "InfoTooltipContent": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ]
+    },
+    "InfoTooltipTrigger": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "InfoTooltip": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ]
+    },
+    "InfoTooltipContent": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ]
+    },
+    "InfoTooltipTrigger": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "inline-alert",
+   "title": "Inline Alert",
+   "tier": "free",
+   "useFor": [
+    "callouts",
+    "form-level errors",
+    "inline notices"
+   ],
+   "aliases": [
+    "callout",
+    "alert box",
+    "notice",
+    "banner message"
+   ],
+   "exports": [
+    "InlineAlert",
+    "InlineAlertIcon",
+    "InlineAlertContent",
+    "InlineAlertHeading",
+    "InlineAlertTitle",
+    "InlineAlertDescription",
+    "InlineAlertActions",
+    "InlineAlertClose"
+   ],
+   "props": {
+    "InlineAlert": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "appearance": [
+      "solid",
+      "soft",
+      "outline",
+      "default"
+     ],
+     "layout": [
+      "horizontal",
+      "vertical"
+     ]
+    }
+   }
+  },
+  {
+   "name": "input",
+   "title": "Input",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Input",
+    "InputAffix",
+    "InputProvider",
+    "InputShell"
+   ],
+   "props": {
+    "Input": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "InputProvider": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "input-group",
+   "title": "Input Group",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "InputGroup",
+    "InputGroupProvider",
+    "InputGroupShell",
+    "InputGroupSlot",
+    "InputGroupAffix",
+    "InputGroupControl",
+    "InputGroupTextarea",
+    "InputGroupToolbar",
+    "InputGroupLeadingIcon",
+    "InputGroupAddon",
+    "InputGroupSelect",
+    "InputGroupButton",
+    "InputGroupCard",
+    "InputGroupKbd",
+    "InputGroupHelperIcon",
+    "InputGroupField"
+   ],
+   "props": {
+    "InputGroup": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "InputGroupProvider": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "InputGroupToolbar": {
+     "position": [
+      "start",
+      "end",
+      "between"
+     ]
+    },
+    "InputGroupKbd": {
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "appearance": [
+      "soft",
+      "outline",
+      "ghost"
+     ]
+    },
+    "InputGroupField": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "input-otp",
+   "title": "Input OTP",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "InputOTP"
+   ],
+   "props": {
+    "InputOTP": {
+     "size": [
+      "lg",
+      "md",
+      "sm"
+     ],
+     "appearance": [
+      "outline",
+      "soft"
+     ]
+    }
+   }
+  },
+  {
+   "name": "input-stepper",
+   "title": "Input Stepper",
+   "tier": "tiered",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "InputStepper"
+   ],
+   "props": {
+    "InputStepper": {
+     "layout": [
+      "split",
+      "detached",
+      "end-controls",
+      "vertical-stepper"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "InputStepper": {
+     "layout": [
+      "end-controls",
+      "vertical-stepper"
+     ]
+    }
+   }
+  },
+  {
+   "name": "input-tag",
+   "title": "Input Tag",
+   "tier": "pro",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "InputTag"
+   ],
+   "props": {
+    "InputTag": {
+     "chips": [
+      "inline",
+      "outside"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "chipSize": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   },
+   "proValues": {
+    "InputTag": {
+     "chips": [
+      "inline",
+      "outside"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "chipSize": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "iso-icons",
+   "title": "Iso Icons",
+   "tier": "free",
+   "useFor": [
+    "blank-screen artwork",
+    "no results and error screens",
+    "first-run illustrations",
+    "no access pages"
+   ],
+   "aliases": [
+    "isometric icons",
+    "spot illustration",
+    "iso illustration",
+    "empty artwork"
+   ],
+   "exports": [
+    "IsoIcon",
+    "IsoAllCaughtUp",
+    "IsoConnectionError",
+    "IsoEmptyArchive",
+    "IsoEmptyCart",
+    "IsoEmptyFolder",
+    "IsoEmptyInbox",
+    "IsoNo3dModels",
+    "IsoNoAccess",
+    "IsoNoAchievements",
+    "IsoNoActivity",
+    "IsoNoAiAgents",
+    "IsoNoAiSuggestions",
+    "IsoNoAnalytics",
+    "IsoNoAnnouncements",
+    "IsoNoApiKeys",
+    "IsoNoApprovals",
+    "IsoNoArticles",
+    "IsoNoAttachments",
+    "IsoNoAutomations",
+    "IsoNoBalance",
+    "IsoNoBankAccounts",
+    "IsoNoBoards",
+    "IsoNoBookmarks",
+    "IsoNoCloudFiles",
+    "IsoNoColors",
+    "IsoNoComponents",
+    "IsoNoContacts",
+    "IsoNoCourses",
+    "IsoNoCredits",
+    "IsoNoDataSources",
+    "IsoNoData",
+    "IsoNoDeployments",
+    "IsoNoDevices",
+    "IsoNoDiscounts",
+    "IsoNoDocuments",
+    "IsoNoDownloads",
+    "IsoNoEarnings",
+    "IsoNoEmails",
+    "IsoNoEvents",
+    "IsoNoFavorites",
+    "IsoNoFilterResults",
+    "IsoNoGoals",
+    "IsoNoHelpArticles",
+    "IsoNoHistory",
+    "IsoNoIdeas",
+    "IsoNoImages",
+    "IsoNoInsights",
+    "IsoNoIntegrations",
+    "IsoNoInvites",
+    "IsoNoInvoices",
+    "IsoNoIssues",
+    "IsoNoJobs",
+    "IsoNoLayers",
+    "IsoNoLikes",
+    "IsoNoLocations",
+    "IsoNoMessages",
+    "IsoNoMilestones",
+    "IsoNoMobileApps",
+    "IsoNoNews",
+    "IsoNoNotes",
+    "IsoNoNotifications",
+    "IsoNoOrders",
+    "IsoNoPayments",
+    "IsoNoPerformance",
+    "IsoNoPhotos",
+    "IsoNoPinned",
+    "IsoNoProfile",
+    "IsoNoProjects",
+    "IsoNoProperties",
+    "IsoNoPurchases",
+    "IsoNoRecordings",
+    "IsoNoRecords",
+    "IsoNoReminders",
+    "IsoNoReports",
+    "IsoNoRepositories",
+    "IsoNoRewards",
+    "IsoNoRows",
+    "IsoNoScans",
+    "IsoNoSearchResults",
+    "IsoNoSecurityAlerts",
+    "IsoNoShipments",
+    "IsoNoSitemap",
+    "IsoNoStores",
+    "IsoNoTasks",
+    "IsoNoTeamMembers",
+    "IsoNoThemes",
+    "IsoNoTickets",
+    "IsoNoVideos",
+    "IsoNoWebsites",
+    "IsoNoWidgets",
+    "IsoNoWorkspaces",
+    "IsoNotConfigured",
+    "IsoNothingSaved",
+    "IsoNothingSelected",
+    "IsoNothingSent",
+    "IsoNothingUploaded",
+    "IsoOffline",
+    "IsoSomethingWentWrong",
+    "IsoTrashEmpty",
+    "IsoUnderConstruction"
+   ],
+   "props": {
+    "IsoIcon": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoAllCaughtUp": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoConnectionError": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoEmptyArchive": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoEmptyCart": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoEmptyFolder": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoEmptyInbox": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNo3dModels": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAccess": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAchievements": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoActivity": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAiAgents": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAiSuggestions": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAnalytics": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAnnouncements": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoApiKeys": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoApprovals": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoArticles": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAttachments": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoAutomations": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoBalance": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoBankAccounts": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoBoards": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoBookmarks": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoCloudFiles": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoColors": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoComponents": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoContacts": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoCourses": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoCredits": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoDataSources": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoData": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoDeployments": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoDevices": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoDiscounts": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoDocuments": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoDownloads": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoEarnings": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoEmails": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoEvents": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoFavorites": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoFilterResults": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoGoals": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoHelpArticles": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoHistory": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoIdeas": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoImages": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoInsights": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoIntegrations": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoInvites": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoInvoices": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoIssues": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoJobs": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoLayers": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoLikes": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoLocations": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoMessages": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoMilestones": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoMobileApps": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoNews": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoNotes": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoNotifications": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoOrders": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoPayments": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoPerformance": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoPhotos": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoPinned": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoProfile": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoProjects": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoProperties": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoPurchases": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoRecordings": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoRecords": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoReminders": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoReports": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoRepositories": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoRewards": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoRows": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoScans": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoSearchResults": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoSecurityAlerts": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoShipments": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoSitemap": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoStores": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoTasks": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoTeamMembers": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoThemes": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoTickets": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoVideos": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoWebsites": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoWidgets": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNoWorkspaces": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNotConfigured": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNothingSaved": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNothingSelected": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNothingSent": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoNothingUploaded": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoOffline": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoSomethingWentWrong": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoTrashEmpty": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    },
+    "IsoUnderConstruction": {
+     "size": [
+      "number",
+      "string"
+     ],
+     "animate": [
+      "hover",
+      "always",
+      "none"
+     ]
+    }
+   }
+  },
+  {
+   "name": "kbd",
+   "title": "Kbd",
+   "tier": "free",
+   "useFor": [
+    "shortcut hints in menus",
+    "tooltips and search fields",
+    "docs that name keys"
+   ],
+   "aliases": [
+    "keyboard key",
+    "keycap",
+    "hotkey",
+    "keyboard shortcut"
+   ],
+   "exports": [
+    "Kbd",
+    "KbdGroup"
+   ],
+   "props": {
+    "Kbd": {
+     "appearance": [
+      "outline",
+      "soft",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "label",
+   "title": "Label",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Label",
+    "LabelBlock",
+    "LabelMain",
+    "LabelIcon",
+    "LabelRequired",
+    "LabelOptional",
+    "LabelDescription",
+    "LabelBadgeSlot",
+    "LabelInfoSlot",
+    "LabelCount"
+   ],
+   "props": {
+    "Label": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelBlock": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelIcon": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelRequired": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelOptional": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelDescription": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelInfoSlot": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "LabelCount": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "markdown",
+   "title": "Markdown",
+   "tier": "pro",
+   "useFor": [
+    "assistant messages in a chat",
+    "streamed AI summaries and answers",
+    "rendering markdown from an API or CMS",
+    "release notes and changelog entries"
+   ],
+   "aliases": [
+    "markdown renderer",
+    "streamdown",
+    "rich text",
+    "prose",
+    "react-markdown",
+    "message content"
+   ],
+   "exports": [
+    "Markdown",
+    "MarkdownCodeBlock"
+   ],
+   "props": {}
+  },
+  {
+   "name": "mesh-gradient",
+   "title": "Mesh Gradient",
+   "tier": "pro",
+   "useFor": [
+    "AI generation loading states",
+    "hero and card backgrounds",
+    "processing screens",
+    "decorative animated surfaces"
+   ],
+   "aliases": [
+    "gradient backdrop",
+    "shader gradient",
+    "animated gradient",
+    "aurora background"
+   ],
+   "exports": [
+    "MeshGradient",
+    "MeshGradientMessage",
+    "MeshGradientMessages",
+    "MeshGradientRoot"
+   ],
+   "props": {}
+  },
+  {
+   "name": "modal",
+   "title": "Modal",
+   "tier": "pro",
+   "useFor": [
+    "confirmations",
+    "focused tasks",
+    "blocking overlays"
+   ],
+   "aliases": [
+    "dialog",
+    "modal dialog",
+    "overlay",
+    "lightbox"
+   ],
+   "exports": [
+    "Modal",
+    "ModalTrigger",
+    "ModalPortal",
+    "ModalBackdrop",
+    "ModalContent",
+    "ModalClose",
+    "ModalHeader",
+    "ModalHeaderContent",
+    "ModalIcon",
+    "ModalTitle",
+    "ModalDescription",
+    "ModalMain",
+    "ModalBody",
+    "ModalFooter"
+   ],
+   "props": {
+    "Modal": {
+     "size": [
+      "md",
+      "lg",
+      "cover"
+     ],
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "placement": [
+      "auto",
+      "top",
+      "center",
+      "bottom"
+     ],
+     "backdrop": [
+      "opaque",
+      "blur",
+      "transparent"
+     ]
+    },
+    "ModalBackdrop": {
+     "backdrop": [
+      "opaque",
+      "blur",
+      "transparent"
+     ]
+    },
+    "ModalHeader": {
+     "align": [
+      "horizontal",
+      "vertical-left",
+      "vertical-center"
+     ]
+    },
+    "ModalIcon": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl"
+     ],
+     "appearance": [
+      "solid",
+      "soft",
+      "neutral",
+      "outline"
+     ],
+     "type": [
+      "stylish",
+      "plain"
+     ]
+    },
+    "ModalFooter": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ],
+     "align": [
+      "end",
+      "between"
+     ]
+    }
+   },
+   "proValues": {
+    "Modal": {
+     "size": [
+      "md",
+      "lg",
+      "cover"
+     ],
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "placement": [
+      "auto",
+      "top",
+      "center",
+      "bottom"
+     ],
+     "backdrop": [
+      "opaque",
+      "blur",
+      "transparent"
+     ]
+    },
+    "ModalBackdrop": {
+     "backdrop": [
+      "opaque",
+      "blur",
+      "transparent"
+     ]
+    },
+    "ModalHeader": {
+     "align": [
+      "horizontal",
+      "vertical-left",
+      "vertical-center"
+     ]
+    },
+    "ModalIcon": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "size": [
+      "2xs",
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl"
+     ],
+     "appearance": [
+      "solid",
+      "soft",
+      "neutral",
+      "outline"
+     ],
+     "type": [
+      "stylish",
+      "plain"
+     ]
+    },
+    "ModalFooter": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ],
+     "align": [
+      "end",
+      "between"
+     ]
+    }
+   }
+  },
+  {
+   "name": "navbar",
+   "title": "Navbar",
+   "tier": "pro",
+   "useFor": [
+    "marketing site headers",
+    "app top bars",
+    "brand and primary navigation"
+   ],
+   "aliases": [
+    "top nav",
+    "header nav",
+    "app bar",
+    "masthead",
+    "site header"
+   ],
+   "exports": [
+    "Navbar",
+    "NavbarBrand",
+    "NavbarSeparator",
+    "NavbarContent",
+    "NavbarLink",
+    "NavbarActions",
+    "NavbarMenuToggle",
+    "NavbarMenu",
+    "NavbarMenuLabel",
+    "NavbarMenuSeparator",
+    "NavbarMenuGroup",
+    "NavbarMenuItem",
+    "NavbarMenuFooter"
+   ],
+   "props": {
+    "Navbar": {
+     "position": [
+      "static",
+      "sticky"
+     ]
+    },
+    "NavbarMenu": {
+     "hideFrom": [
+      "sm",
+      "md",
+      "lg",
+      "xl"
+     ],
+     "anchor": [
+      "screen",
+      "bar"
+     ]
+    }
+   },
+   "proValues": {
+    "Navbar": {
+     "position": [
+      "static",
+      "sticky"
+     ]
+    },
+    "NavbarMenu": {
+     "hideFrom": [
+      "sm",
+      "md",
+      "lg",
+      "xl"
+     ],
+     "anchor": [
+      "screen",
+      "bar"
+     ]
+    }
+   }
+  },
+  {
+   "name": "pagination",
+   "title": "Pagination",
+   "tier": "tiered",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Pagination",
+    "PaginationContent",
+    "PaginationLink",
+    "PaginationFirst",
+    "PaginationPrevious",
+    "PaginationNext",
+    "PaginationLast",
+    "PaginationEllipsis",
+    "PaginationStatus",
+    "PaginationStart",
+    "PaginationEnd",
+    "PaginationNumbers"
+   ],
+   "props": {
+    "Pagination": {
+     "layout": [
+      "compact",
+      "compact-grouped",
+      "full",
+      "split",
+      "data-table",
+      "grouped",
+      "full-pager",
+      "compact-pager"
+     ]
+    }
+   },
+   "proValues": {
+    "Pagination": {
+     "layout": [
+      "full",
+      "split",
+      "data-table",
+      "grouped",
+      "full-pager",
+      "compact-pager"
+     ]
+    }
+   }
+  },
+  {
+   "name": "password-strength",
+   "title": "Password Strength",
+   "tier": "pro",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "PasswordStrength"
+   ],
+   "props": {
+    "PasswordStrength": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "strength": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "proValues": {
+    "PasswordStrength": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "strength": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "name": "phone-input",
+   "title": "Phone Input",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "PhoneInput"
+   ],
+   "props": {
+    "PhoneInput": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "placeholder-logo",
+   "title": "Placeholder Logo",
+   "tier": "free",
+   "useFor": [
+    "auth screen logos",
+    "header and sidebar brand slots",
+    "customer logo walls",
+    "testimonials",
+    "integration grids"
+   ],
+   "aliases": [
+    "placeholder logo",
+    "logo placeholder",
+    "fake logo",
+    "dummy logo",
+    "brand placeholder"
+   ],
+   "exports": [
+    "PlaceholderLogo"
+   ],
+   "props": {
+    "PlaceholderLogo": {
+     "brand": [
+      "orbit",
+      "spark",
+      "nexus",
+      "prism",
+      "wellspring",
+      "oasis",
+      "vertex",
+      "sentinel",
+      "atlas",
+      "bloom",
+      "createui"
+     ],
+     "type": [
+      "lockup",
+      "mark",
+      "badge"
+     ],
+     "variant": [
+      "brand",
+      "neutral"
+     ],
+     "appearance": [
+      "solid",
+      "gradient"
+     ]
+    }
+   }
+  },
+  {
+   "name": "popover",
+   "title": "Popover",
+   "tier": "pro",
+   "useFor": [
+    "contextual panels",
+    "anchored menus",
+    "rich tooltips"
+   ],
+   "aliases": [
+    "popup",
+    "floating panel",
+    "anchored overlay"
+   ],
+   "exports": [
+    "Popover",
+    "PopoverActions",
+    "PopoverActionText",
+    "PopoverAnchor",
+    "PopoverArrow",
+    "PopoverBody",
+    "PopoverClose",
+    "PopoverContent",
+    "PopoverDescription",
+    "PopoverFooter",
+    "PopoverHeader",
+    "PopoverImage",
+    "PopoverTitle",
+    "PopoverTrigger"
+   ],
+   "props": {
+    "PopoverContent": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ]
+    }
+   },
+   "proValues": {
+    "PopoverContent": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ]
+    }
+   }
+  },
+  {
+   "name": "progress",
+   "title": "Progress",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Progress"
+   ],
+   "props": {
+    "Progress": {
+     "type": [
+      "line",
+      "circle"
+     ],
+     "variant": [
+      "primary",
+      "info",
+      "success",
+      "warning",
+      "danger",
+      "away",
+      "neutral",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "gradient"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "prompt-input",
+   "title": "Prompt Input",
+   "tier": "pro",
+   "useFor": [
+    "the message box of an AI chat or copilot",
+    "follow-up fields under a generated answer",
+    "ask about this page boxes",
+    "composers with attachments and a stop button while streaming"
+   ],
+   "aliases": [
+    "chat box",
+    "composer",
+    "message box",
+    "prompt box",
+    "prompt composer",
+    "ai prompt bar",
+    "chat composer"
+   ],
+   "exports": [
+    "PromptInput",
+    "PromptInputAction",
+    "PromptInputAttachments",
+    "PromptInputContent",
+    "PromptInputContextUsage",
+    "PromptInputError",
+    "PromptInputFooter",
+    "PromptInputRecording",
+    "PromptInputRoot",
+    "PromptInputSend",
+    "PromptInputShell",
+    "PromptInputTextArea",
+    "PromptInputToolbar",
+    "PromptInputToolbarEnd",
+    "PromptInputToolbarStart",
+    "PromptInputTray"
+   ],
+   "props": {
+    "PromptInput": {
+     "status": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "recording"
+     ],
+     "maxHeight": [
+      "number",
+      "string"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ],
+     "variant": [
+      "primary",
+      "secondary"
+     ],
+     "layout": [
+      "stacked",
+      "compact",
+      "inline"
+     ]
+    },
+    "PromptInputRecording": {
+     "duration": [
+      "number",
+      "string"
+     ]
+    },
+    "PromptInputRoot": {
+     "status": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "recording"
+     ],
+     "maxHeight": [
+      "number",
+      "string"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ],
+     "variant": [
+      "primary",
+      "secondary"
+     ],
+     "layout": [
+      "stacked",
+      "compact",
+      "inline"
+     ]
+    },
+    "PromptInputSend": {
+     "status": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "recording"
+     ]
+    }
+   },
+   "proValues": {
+    "PromptInput": {
+     "status": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "recording"
+     ],
+     "maxHeight": [
+      "number",
+      "string"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ],
+     "variant": [
+      "primary",
+      "secondary"
+     ],
+     "layout": [
+      "stacked",
+      "compact",
+      "inline"
+     ]
+    },
+    "PromptInputRecording": {
+     "duration": [
+      "number",
+      "string"
+     ]
+    },
+    "PromptInputRoot": {
+     "status": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "recording"
+     ],
+     "maxHeight": [
+      "number",
+      "string"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ],
+     "variant": [
+      "primary",
+      "secondary"
+     ],
+     "layout": [
+      "stacked",
+      "compact",
+      "inline"
+     ]
+    },
+    "PromptInputSend": {
+     "status": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "recording"
+     ]
+    }
+   }
+  },
+  {
+   "name": "prompt-input-queue",
+   "title": "Prompt Input Queue",
+   "tier": "pro",
+   "useFor": [
+    "prompts typed while a response is still streaming",
+    "reorderable lists of pending follow-ups",
+    "send now or remove actions on queued prompts"
+   ],
+   "aliases": [
+    "prompt queue",
+    "follow-up queue",
+    "queued messages",
+    "message queue"
+   ],
+   "exports": [
+    "PromptInputQueue",
+    "PromptInputQueueItem",
+    "PromptInputQueueItemAction",
+    "PromptInputQueueItemActions",
+    "PromptInputQueueItemAttachments",
+    "PromptInputQueueItemAttachmentsOverflow",
+    "PromptInputQueueItemBody",
+    "PromptInputQueueItemContent",
+    "PromptInputQueueItemDescription",
+    "PromptInputQueueItemHandle",
+    "PromptInputQueueItemIcon",
+    "PromptInputQueueItemMore",
+    "PromptInputQueueItemRemove",
+    "PromptInputQueueList",
+    "PromptInputQueueRoot"
+   ],
+   "props": {
+    "PromptInputQueue": {
+     "actionsVisibility": [
+      "always",
+      "hover"
+     ]
+    },
+    "PromptInputQueueList": {
+     "axis": [
+      "x",
+      "y"
+     ]
+    },
+    "PromptInputQueueRoot": {
+     "actionsVisibility": [
+      "always",
+      "hover"
+     ]
+    }
+   },
+   "proValues": {
+    "PromptInputQueue": {
+     "actionsVisibility": [
+      "always",
+      "hover"
+     ]
+    },
+    "PromptInputQueueList": {
+     "axis": [
+      "x",
+      "y"
+     ]
+    },
+    "PromptInputQueueRoot": {
+     "actionsVisibility": [
+      "always",
+      "hover"
+     ]
+    }
+   }
+  },
+  {
+   "name": "prompt-input-tokens",
+   "title": "Prompt Input Tokens",
+   "tier": "pro",
+   "useFor": [
+    "mentioning people or files in a chat composer",
+    "slash commands inside a prompt",
+    "inline chips in the message field"
+   ],
+   "aliases": [
+    "mentions",
+    "at mentions",
+    "slash commands",
+    "token editor",
+    "mention editor",
+    "inline mention pills"
+   ],
+   "exports": [
+    "PromptInputToken",
+    "PromptInputTokenInput",
+    "PromptInputTokens",
+    "PromptInputTokensRoot",
+    "PromptInputTokenSuggestions"
+   ],
+   "props": {}
+  },
+  {
+   "name": "prompt-suggestion",
+   "title": "Prompt Suggestion",
+   "tier": "pro",
+   "useFor": [
+    "empty state of a chat thread",
+    "copilot panel landing screen",
+    "template picker that starts a conversation",
+    "quick actions above a prompt input"
+   ],
+   "aliases": [
+    "suggested prompts",
+    "starter prompts",
+    "prompt chips",
+    "conversation starters",
+    "quick prompts",
+    "prompt templates"
+   ],
+   "exports": [
+    "PromptSuggestion",
+    "PromptSuggestionRoot",
+    "PromptSuggestionHeader",
+    "PromptSuggestionTitle",
+    "PromptSuggestionDescription",
+    "PromptSuggestionGroup",
+    "PromptSuggestionItems",
+    "PromptSuggestionItem",
+    "PromptSuggestionItemText",
+    "PromptSuggestionItemTitle",
+    "PromptSuggestionItemDescription",
+    "PromptSuggestionItemMeta",
+    "PromptSuggestionItemTags",
+    "PromptSuggestionItemFooter"
+   ],
+   "props": {
+    "PromptSuggestion": {
+     "layout": [
+      "row",
+      "card",
+      "chip",
+      "tile",
+      "list",
+      "pill"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "PromptSuggestionRoot": {
+     "layout": [
+      "row",
+      "card",
+      "chip",
+      "tile",
+      "list",
+      "pill"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "PromptSuggestionGroup": {
+     "headingLevel": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   },
+   "proValues": {
+    "PromptSuggestion": {
+     "layout": [
+      "row",
+      "card",
+      "chip",
+      "tile",
+      "list",
+      "pill"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "PromptSuggestionRoot": {
+     "layout": [
+      "row",
+      "card",
+      "chip",
+      "tile",
+      "list",
+      "pill"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "PromptSuggestionGroup": {
+     "headingLevel": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   }
+  },
+  {
+   "name": "radio",
+   "title": "Radio",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Radio"
+   ],
+   "props": {
+    "Radio": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "on-color"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "radio-group",
+   "title": "Radio Group",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "RadioGroup"
+   ],
+   "props": {
+    "RadioGroup": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "placement": [
+      "start",
+      "end"
+     ]
+    }
+   }
+  },
+  {
+   "name": "rating",
+   "title": "Rating",
+   "tier": "pro",
+   "useFor": [
+    "product reviews",
+    "satisfaction surveys",
+    "like scales",
+    "showing an average score"
+   ],
+   "aliases": [
+    "star rating",
+    "review stars",
+    "star ratings",
+    "score"
+   ],
+   "exports": [
+    "Rating",
+    "RatingItem",
+    "RatingSummary",
+    "RatingSummaryScore",
+    "RatingSummaryReviews",
+    "RatingSummaryDot"
+   ],
+   "props": {
+    "Rating": {
+     "size": [
+      "xs",
+      "md"
+     ],
+     "type": [
+      "star",
+      "heart",
+      "emoji",
+      "number"
+     ],
+     "variant": [
+      "colorful",
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "shape": [
+      "sharp",
+      "rounded"
+     ],
+     "container": [
+      "none",
+      "rounded",
+      "circle"
+     ],
+     "precision": [
+      "full",
+      "half"
+     ],
+     "animation": [
+      "fade",
+      "sweep"
+     ]
+    },
+    "RatingItem": {
+     "type": [
+      "star",
+      "heart",
+      "emoji",
+      "number"
+     ],
+     "variant": [
+      "colorful",
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "shape": [
+      "sharp",
+      "rounded"
+     ],
+     "container": [
+      "none",
+      "rounded",
+      "circle"
+     ],
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummary": {
+     "tint": [
+      "none",
+      "primary",
+      "neutral-soft",
+      "neutral-outline",
+      "yellow"
+     ],
+     "layout": [
+      "row",
+      "stacked"
+     ],
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummaryScore": {
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummaryReviews": {
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummaryDot": {
+     "size": [
+      "xs",
+      "md"
+     ]
+    }
+   },
+   "proValues": {
+    "Rating": {
+     "size": [
+      "xs",
+      "md"
+     ],
+     "type": [
+      "star",
+      "heart",
+      "emoji",
+      "number"
+     ],
+     "variant": [
+      "colorful",
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "shape": [
+      "sharp",
+      "rounded"
+     ],
+     "container": [
+      "none",
+      "rounded",
+      "circle"
+     ],
+     "precision": [
+      "full",
+      "half"
+     ],
+     "animation": [
+      "fade",
+      "sweep"
+     ]
+    },
+    "RatingItem": {
+     "type": [
+      "star",
+      "heart",
+      "emoji",
+      "number"
+     ],
+     "variant": [
+      "colorful",
+      "primary",
+      "neutral"
+     ],
+     "appearance": [
+      "filled",
+      "outline"
+     ],
+     "shape": [
+      "sharp",
+      "rounded"
+     ],
+     "container": [
+      "none",
+      "rounded",
+      "circle"
+     ],
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummary": {
+     "tint": [
+      "none",
+      "primary",
+      "neutral-soft",
+      "neutral-outline",
+      "yellow"
+     ],
+     "layout": [
+      "row",
+      "stacked"
+     ],
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummaryScore": {
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummaryReviews": {
+     "size": [
+      "xs",
+      "md"
+     ]
+    },
+    "RatingSummaryDot": {
+     "size": [
+      "xs",
+      "md"
+     ]
+    }
+   }
+  },
+  {
+   "name": "scroll-area",
+   "title": "Scroll Area",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "ScrollArea",
+    "ScrollBar"
+   ],
+   "props": {
+    "ScrollArea": {
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "orientation": [
+      "vertical",
+      "horizontal",
+      "both"
+     ]
+    },
+    "ScrollBar": {
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "segmented-control",
+   "title": "Segmented Control",
+   "tier": "free",
+   "useFor": [
+    "mutually exclusive options",
+    "view toggles",
+    "pricing period switch"
+   ],
+   "aliases": [
+    "segmented",
+    "segment switcher",
+    "option switcher",
+    "single choice toggle"
+   ],
+   "exports": [
+    "SegmentedControl",
+    "SegmentedControlItem"
+   ],
+   "props": {
+    "SegmentedControl": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "appearance": [
+      "flat",
+      "grouped"
+     ]
+    },
+    "SegmentedControlItem": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "appearance": [
+      "flat",
+      "grouped"
+     ]
+    }
+   }
+  },
+  {
+   "name": "select",
+   "title": "Select",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Select",
+    "SelectProvider",
+    "SelectShell",
+    "SelectContent",
+    "SelectGroup",
+    "SelectItem",
+    "SelectLabel",
+    "SelectSearch",
+    "SelectSeparator",
+    "SelectTrigger",
+    "SelectValue"
+   ],
+   "props": {
+    "Select": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    },
+    "SelectProvider": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    },
+    "SelectTrigger": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    }
+   }
+  },
+  {
+   "name": "separator",
+   "title": "Separator",
+   "tier": "tiered",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Separator"
+   ],
+   "props": {
+    "Separator": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ],
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "variant": [
+      "solid",
+      "dashed"
+     ]
+    }
+   },
+   "proValues": {
+    "Separator": {
+     "variant": [
+      "solid",
+      "dashed"
+     ]
+    }
+   }
+  },
+  {
+   "name": "sidebar",
+   "title": "Sidebar",
+   "tier": "pro",
+   "useFor": [
+    "dashboard and app navigation",
+    "collapsible side rails",
+    "product side panels"
+   ],
+   "aliases": [
+    "side nav",
+    "app rail",
+    "side panel",
+    "dashboard nav"
+   ],
+   "exports": [
+    "Sidebar",
+    "SidebarHeader",
+    "SidebarBrand",
+    "SidebarTrigger",
+    "SidebarRailItems",
+    "SidebarRailButton",
+    "SidebarContent",
+    "SidebarGroup",
+    "SidebarGroupLabel",
+    "SidebarMenu",
+    "SidebarMenuItem",
+    "SidebarMenuButton",
+    "SidebarFooter"
+   ],
+   "props": {
+    "Sidebar": {
+     "layout": [
+      "default",
+      "combined"
+     ],
+     "mobileBehavior": [
+      "static",
+      "drawer"
+     ]
+    }
+   },
+   "proValues": {
+    "Sidebar": {
+     "layout": [
+      "default",
+      "combined"
+     ],
+     "mobileBehavior": [
+      "static",
+      "drawer"
+     ]
+    }
+   }
+  },
+  {
+   "name": "size-scale",
+   "title": "Size scale",
+   "tier": "free",
+   "useFor": [
+    "size",
+    "height",
+    "alignment"
+   ],
+   "aliases": [
+    "sizes",
+    "row height",
+    "size scale"
+   ],
+   "exports": [],
+   "props": {}
+  },
+  {
+   "name": "skeleton",
+   "title": "Skeleton",
+   "tier": "free",
+   "useFor": [
+    "loading states",
+    "placeholder layout while data loads",
+    "list and card loading"
+   ],
+   "aliases": [
+    "loading placeholder",
+    "placeholder bars",
+    "content loader"
+   ],
+   "exports": [
+    "Skeleton",
+    "SkeletonGroup",
+    "SkeletonText"
+   ],
+   "props": {
+    "Skeleton": {
+     "shape": [
+      "rounded",
+      "circle"
+     ],
+     "animation": [
+      "shimmer",
+      "pulse",
+      "none"
+     ]
+    },
+    "SkeletonText": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "slider",
+   "title": "Slider",
+   "tier": "tiered",
+   "useFor": [
+    "value selection",
+    "volume control",
+    "brightness or opacity",
+    "value within a range"
+   ],
+   "aliases": [
+    "range control",
+    "scrubber",
+    "value scrubber"
+   ],
+   "exports": [
+    "Slider"
+   ],
+   "props": {
+    "Slider": {
+     "variant": [
+      "primary",
+      "neutral"
+     ],
+     "size": [
+      "md",
+      "sm",
+      "xs"
+     ],
+     "track": [
+      "rail",
+      "bar"
+     ],
+     "thumbType": [
+      "short",
+      "long"
+     ],
+     "tooltip": [
+      "top",
+      "bottom"
+     ]
+    }
+   },
+   "proValues": {
+    "Slider": {
+     "track": [
+      "rail",
+      "bar"
+     ],
+     "thumbType": [
+      "short",
+      "long"
+     ],
+     "tooltip": [
+      "top",
+      "bottom"
+     ]
+    }
+   }
+  },
+  {
+   "name": "social-login-button",
+   "title": "Social Login Button",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "SocialLoginButton"
+   ],
+   "props": {
+    "SocialLoginButton": {
+     "size": [
+      "lg",
+      "md",
+      "sm"
+     ],
+     "appearance": [
+      "colorful",
+      "black",
+      "white"
+     ],
+     "brand": [
+      "apple",
+      "behance",
+      "discord",
+      "dribbble",
+      "facebook",
+      "github",
+      "gitlab",
+      "google",
+      "linkedin",
+      "microsoft",
+      "slack",
+      "sso",
+      "x",
+      "custom"
+     ]
+    }
+   }
+  },
+  {
+   "name": "sparkline",
+   "title": "Sparkline",
+   "tier": "pro",
+   "useFor": [
+    "metric cards that need recent history next to the number",
+    "a table column showing each row's trend",
+    "account or project lists with a traffic curve per row",
+    "dashboard tiles where a full chart would be too much"
+   ],
+   "aliases": [
+    "mini chart",
+    "trend line",
+    "inline chart",
+    "micro chart",
+    "tiny line chart",
+    "spark chart"
+   ],
+   "exports": [
+    "Sparkline"
+   ],
+   "props": {
+    "Sparkline": {
+     "type": [
+      "line",
+      "bar"
+     ],
+     "trend": [
+      "up",
+      "down",
+      "neutral",
+      "auto"
+     ]
+    }
+   },
+   "proValues": {
+    "Sparkline": {
+     "type": [
+      "line",
+      "bar"
+     ],
+     "trend": [
+      "up",
+      "down",
+      "neutral",
+      "auto"
+     ]
+    }
+   }
+  },
+  {
+   "name": "spinner",
+   "title": "Spinner",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Spinner"
+   ],
+   "props": {
+    "Spinner": {
+     "variant": [
+      "primary",
+      "info",
+      "success",
+      "warning",
+      "danger",
+      "away",
+      "neutral",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "gradient"
+     ],
+     "cap": [
+      "sharp",
+      "rounded"
+     ],
+     "line": [
+      "short",
+      "long"
+     ],
+     "animation": [
+      "spin",
+      "pulse",
+      "tick"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "status-badge",
+   "title": "Status Badge",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "StatusBadge"
+   ],
+   "props": {
+    "StatusBadge": {
+     "variant": [
+      "primary",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "highlighted",
+      "away",
+      "verified",
+      "cyan",
+      "lime",
+      "neutral",
+      "on-color"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    }
+   }
+  },
+  {
+   "name": "stepper",
+   "title": "Stepper",
+   "tier": "tiered",
+   "useFor": [
+    "onboarding",
+    "checkout",
+    "multi-step forms",
+    "setup wizards"
+   ],
+   "aliases": [
+    "steps",
+    "wizard",
+    "multi-step",
+    "step indicator"
+   ],
+   "exports": [
+    "Stepper",
+    "StepperTrigger",
+    "StepperDot",
+    "StepperDots",
+    "StepperHeading",
+    "StepperTitle",
+    "StepperBadgeItem",
+    "StepperItem",
+    "StepperIndicator",
+    "StepperIcon",
+    "StepperLine",
+    "StepperContent",
+    "StepperContentHead",
+    "StepperDescription",
+    "StepperActions",
+    "StepperCompactItem"
+   ],
+   "props": {
+    "Stepper": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "layout": [
+      "default",
+      "compact",
+      "badge"
+     ]
+    },
+    "StepperDot": {
+     "variant": [
+      "neutral",
+      "primary",
+      "inverse",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "outline"
+     ],
+     "shape": [
+      "circle",
+      "pill",
+      "bar"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "StepperDots": {
+     "shape": [
+      "circle",
+      "pill",
+      "bar"
+     ],
+     "variant": [
+      "neutral",
+      "primary",
+      "inverse",
+      "on-color"
+     ],
+     "appearance": [
+      "solid",
+      "outline"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md"
+     ]
+    },
+    "StepperTitle": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "tone": [
+      "default",
+      "accent",
+      "inherit"
+     ]
+    },
+    "StepperBadgeItem": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    },
+    "StepperItem": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "layout": [
+      "default",
+      "compact",
+      "badge"
+     ],
+     "variant": [
+      "primary",
+      "info",
+      "success",
+      "danger",
+      "neutral-solid"
+     ]
+    },
+    "StepperIcon": {
+     "variant": [
+      "primary",
+      "info",
+      "success",
+      "danger",
+      "neutral-solid"
+     ],
+     "appearance": [
+      "soft",
+      "outline",
+      "solid"
+     ],
+     "shape": [
+      "rounded",
+      "pill"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "step": [
+      "main",
+      "sub"
+     ]
+    },
+    "StepperLine": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ],
+     "variant": [
+      "neutral-solid",
+      "primary",
+      "info",
+      "success",
+      "danger"
+     ],
+     "appearance": [
+      "solid",
+      "soft"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "fillVariant": [
+      "neutral-solid",
+      "primary",
+      "info",
+      "success",
+      "danger"
+     ]
+    },
+    "StepperDescription": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "tone": [
+      "default",
+      "accent",
+      "inherit"
+     ]
+    },
+    "StepperCompactItem": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "alignment": [
+      "top",
+      "left",
+      "right"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    }
+   },
+   "proValues": {
+    "StepperItem": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "layout": [
+      "default",
+      "compact",
+      "badge"
+     ],
+     "variant": [
+      "primary",
+      "info",
+      "success",
+      "danger",
+      "neutral-solid"
+     ]
+    },
+    "StepperIcon": {
+     "variant": [
+      "primary",
+      "info",
+      "success",
+      "danger",
+      "neutral-solid"
+     ],
+     "appearance": [
+      "soft",
+      "outline",
+      "solid"
+     ],
+     "shape": [
+      "rounded",
+      "pill"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "step": [
+      "main",
+      "sub"
+     ]
+    },
+    "StepperLine": {
+     "orientation": [
+      "horizontal",
+      "vertical"
+     ],
+     "variant": [
+      "neutral-solid",
+      "primary",
+      "info",
+      "success",
+      "danger"
+     ],
+     "appearance": [
+      "solid",
+      "soft"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "fillVariant": [
+      "neutral-solid",
+      "primary",
+      "info",
+      "success",
+      "danger"
+     ]
+    },
+    "StepperDescription": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ],
+     "tone": [
+      "default",
+      "accent",
+      "inherit"
+     ]
+    },
+    "StepperCompactItem": {
+     "status": [
+      "active",
+      "completed",
+      "error",
+      "locked"
+     ],
+     "alignment": [
+      "top",
+      "left",
+      "right"
+     ],
+     "size": [
+      "sm",
+      "md"
+     ]
+    }
+   }
+  },
+  {
+   "name": "switch",
+   "title": "Switch",
+   "tier": "free",
+   "useFor": [
+    "boolean settings",
+    "enable disable",
+    "instant preferences"
+   ],
+   "aliases": [
+    "toggle",
+    "on off toggle"
+   ],
+   "exports": [
+    "Switch"
+   ],
+   "props": {
+    "Switch": {
+     "variant": [
+      "primary",
+      "info",
+      "neutral",
+      "on-color",
+      "semantic"
+     ],
+     "size": [
+      "lg",
+      "sm",
+      "md",
+      "xs"
+     ],
+     "thumbType": [
+      "short",
+      "long"
+     ]
+    }
+   }
+  },
+  {
+   "name": "switch-group",
+   "title": "Switch Group",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "SwitchGroup"
+   ],
+   "props": {
+    "SwitchGroup": {
+     "variant": [
+      "primary",
+      "info",
+      "neutral",
+      "on-color",
+      "semantic"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ],
+     "thumbType": [
+      "short",
+      "long"
+     ],
+     "placement": [
+      "start",
+      "end"
+     ]
+    }
+   }
+  },
+  {
+   "name": "tab-menu",
+   "title": "Tab Menu",
+   "tier": "tiered",
+   "useFor": [
+    "view switching",
+    "section navigation",
+    "settings panels",
+    "routed nav"
+   ],
+   "aliases": [
+    "tab bar",
+    "tabbar",
+    "tab strip",
+    "tab nav"
+   ],
+   "exports": [
+    "TabMenu",
+    "TabMenuItem"
+   ],
+   "props": {
+    "TabMenu": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "iconPosition": [
+      "leading",
+      "top"
+     ],
+     "layout": [
+      "vertical-button",
+      "horizontal-line",
+      "horizontal-button"
+     ],
+     "indicator": [
+      "start",
+      "top",
+      "bottom"
+     ]
+    }
+   },
+   "proValues": {
+    "TabMenu": {
+     "layout": [
+      "vertical-button",
+      "horizontal-line",
+      "horizontal-button"
+     ],
+     "indicator": [
+      "start",
+      "top",
+      "bottom"
+     ]
+    }
+   }
+  },
+  {
+   "name": "table",
+   "title": "Table",
+   "tier": "pro",
+   "useFor": [
+    "tabular data",
+    "admin and dashboard lists",
+    "sortable and selectable record lists",
+    "resizable column grids"
+   ],
+   "aliases": [
+    "data table",
+    "data grid",
+    "grid",
+    "rows and columns",
+    "spreadsheet view"
+   ],
+   "exports": [
+    "Table",
+    "TableProvider",
+    "TableContainer",
+    "TableHeader",
+    "TableColumn",
+    "TableResizer",
+    "TableBody",
+    "TableRow",
+    "TableCell",
+    "TableCellContent",
+    "TableSelectionColumn",
+    "TableSelectionCell",
+    "TableCheckbox",
+    "TableDragHandle",
+    "TableDragSpacer",
+    "TableDropIndicator",
+    "TableEmpty",
+    "TableLoading",
+    "TableLoadMore",
+    "TableFooter"
+   ],
+   "props": {
+    "Table": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "dividers": [
+      "rows",
+      "grid",
+      "none"
+     ]
+    },
+    "TableProvider": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "dividers": [
+      "rows",
+      "grid",
+      "none"
+     ]
+    },
+    "TableContainer": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "dividers": [
+      "rows",
+      "grid",
+      "none"
+     ],
+     "scrollbar": [
+      "thin",
+      "auto",
+      "hidden"
+     ]
+    },
+    "TableColumn": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ]
+    },
+    "TableCell": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ],
+     "variant": [
+      "default",
+      "controls",
+      "media",
+      "trend"
+     ]
+    },
+    "TableSelectionColumn": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ]
+    },
+    "TableSelectionCell": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ],
+     "variant": [
+      "default",
+      "controls",
+      "media",
+      "trend"
+     ]
+    }
+   },
+   "proValues": {
+    "Table": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "dividers": [
+      "rows",
+      "grid",
+      "none"
+     ]
+    },
+    "TableProvider": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "dividers": [
+      "rows",
+      "grid",
+      "none"
+     ]
+    },
+    "TableContainer": {
+     "size": [
+      "sm",
+      "md"
+     ],
+     "appearance": [
+      "filled",
+      "ghost"
+     ],
+     "dividers": [
+      "rows",
+      "grid",
+      "none"
+     ],
+     "scrollbar": [
+      "thin",
+      "auto",
+      "hidden"
+     ]
+    },
+    "TableColumn": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ]
+    },
+    "TableCell": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ],
+     "variant": [
+      "default",
+      "controls",
+      "media",
+      "trend"
+     ]
+    },
+    "TableSelectionColumn": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ]
+    },
+    "TableSelectionCell": {
+     "align": [
+      "start",
+      "center",
+      "end"
+     ],
+     "pinned": [
+      "start",
+      "end"
+     ],
+     "variant": [
+      "default",
+      "controls",
+      "media",
+      "trend"
+     ]
+    }
+   }
+  },
+  {
+   "name": "tabs",
+   "title": "Tabs",
+   "tier": "tiered",
+   "useFor": [
+    "content switching",
+    "in-page panels",
+    "settings sections",
+    "view modes"
+   ],
+   "aliases": [
+    "content tabs",
+    "tab panels",
+    "tabbed interface",
+    "tab view",
+    "tabset"
+   ],
+   "exports": [
+    "Tabs",
+    "TabsList",
+    "TabsTrigger",
+    "TabsContent"
+   ],
+   "props": {
+    "Tabs": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "iconPosition": [
+      "leading",
+      "top"
+     ],
+     "layout": [
+      "vertical-button",
+      "horizontal-line",
+      "horizontal-button"
+     ],
+     "indicator": [
+      "start",
+      "top",
+      "bottom"
+     ]
+    }
+   },
+   "proValues": {
+    "Tabs": {
+     "layout": [
+      "vertical-button",
+      "horizontal-line",
+      "horizontal-button"
+     ],
+     "indicator": [
+      "start",
+      "top",
+      "bottom"
+     ]
+    }
+   }
+  },
+  {
+   "name": "text-link",
+   "title": "Text Link",
+   "tier": "free",
+   "useFor": [
+    "inline navigation",
+    "prose links",
+    "external links"
+   ],
+   "aliases": [
+    "hyperlink",
+    "anchor",
+    "inline link"
+   ],
+   "exports": [
+    "TextLink"
+   ],
+   "props": {
+    "TextLink": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "success",
+      "info"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "text-shimmer",
+   "title": "Text Shimmer",
+   "tier": "pro",
+   "useFor": [
+    "assistant thinking and reasoning labels",
+    "tool call progress rows",
+    "streaming or generating status text",
+    "short in-progress labels in buttons and badges"
+   ],
+   "aliases": [
+    "shimmer text",
+    "loading text",
+    "thinking text",
+    "shiny text",
+    "streaming status"
+   ],
+   "exports": [
+    "TextShimmer"
+   ],
+   "props": {}
+  },
+  {
+   "name": "textarea",
+   "title": "Textarea",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Textarea"
+   ],
+   "props": {
+    "Textarea": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ],
+     "resizable": [
+      "x",
+      "y",
+      "both"
+     ]
+    }
+   }
+  },
+  {
+   "name": "timeline",
+   "title": "Timeline",
+   "tier": "pro",
+   "useFor": [
+    "activity feeds",
+    "order and shipment tracking",
+    "release history",
+    "audit logs"
+   ],
+   "aliases": [
+    "activity feed",
+    "event log",
+    "history",
+    "audit trail",
+    "order tracking"
+   ],
+   "exports": [
+    "Timeline",
+    "TimelineDescription",
+    "TimelineHeader",
+    "TimelineItem",
+    "TimelineTime",
+    "TimelineTitle"
+   ],
+   "props": {
+    "Timeline": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "TimelineItem": {
+     "variant": [
+      "neutral",
+      "primary",
+      "success",
+      "danger",
+      "warning",
+      "info"
+     ],
+     "status": [
+      "complete",
+      "current",
+      "upcoming"
+     ]
+    }
+   },
+   "proValues": {
+    "Timeline": {
+     "size": [
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "TimelineItem": {
+     "variant": [
+      "neutral",
+      "primary",
+      "success",
+      "danger",
+      "warning",
+      "info"
+     ],
+     "status": [
+      "complete",
+      "current",
+      "upcoming"
+     ]
+    }
+   }
+  },
+  {
+   "name": "toast",
+   "title": "Toast",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Toast",
+    "ToastBody",
+    "ToastIcon",
+    "ToastContent",
+    "ToastTitle",
+    "ToastDescription",
+    "ToastAction",
+    "ToastClose",
+    "ToastProgress",
+    "Toaster"
+   ],
+   "props": {
+    "Toast": {
+     "variant": [
+      "primary",
+      "neutral",
+      "danger",
+      "success",
+      "warning",
+      "info",
+      "away"
+     ],
+     "appearance": [
+      "solid",
+      "soft",
+      "outline",
+      "default"
+     ]
+    },
+    "Toaster": {
+     "position": [
+      "bottom-right",
+      "bottom-left",
+      "top-right",
+      "top-left"
+     ]
+    }
+   }
+  },
+  {
+   "name": "toggle-group",
+   "title": "Toggle Group",
+   "tier": "free",
+   "useFor": [
+    "text formatting toolbars",
+    "view options",
+    "filters where several can be on"
+   ],
+   "aliases": [
+    "formatting toolbar",
+    "pressed state",
+    "multi toggle",
+    "text style toolbar"
+   ],
+   "exports": [
+    "Toggle",
+    "ToggleGroup",
+    "ToggleGroupItem"
+   ],
+   "props": {
+    "Toggle": {
+     "appearance": [
+      "grouped",
+      "outline",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    },
+    "ToggleGroup": {
+     "appearance": [
+      "grouped",
+      "outline",
+      "ghost"
+     ],
+     "size": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+     ]
+    }
+   }
+  },
+  {
+   "name": "tokens",
+   "title": "Design tokens",
+   "tier": "free",
+   "useFor": [
+    "styling",
+    "colors",
+    "spacing",
+    "typography"
+   ],
+   "aliases": [
+    "colors",
+    "spacing",
+    "typography",
+    "radius",
+    "shadow",
+    "themes",
+    "theme",
+    "design tokens"
+   ],
+   "exports": [],
+   "props": {}
+  },
+  {
+   "name": "tooltip",
+   "title": "Tooltip",
+   "tier": "free",
+   "useFor": [],
+   "aliases": [],
+   "exports": [
+    "Tooltip",
+    "TooltipContent",
+    "TooltipProvider",
+    "TooltipTrigger"
+   ],
+   "props": {
+    "TooltipContent": {
+     "variant": [
+      "primary",
+      "neutral",
+      "inverse",
+      "danger",
+      "info"
+     ],
+     "side": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ]
+    }
+   }
+  },
+  {
+   "name": "tree-view",
+   "title": "Tree View",
+   "tier": "pro",
+   "useFor": [
+    "file and folder explorers",
+    "permission and scope pickers",
+    "category or taxonomy browsers",
+    "nested navigation and outlines"
+   ],
+   "aliases": [
+    "file tree",
+    "folder tree",
+    "file explorer",
+    "hierarchy",
+    "nested list",
+    "treeview"
+   ],
+   "exports": [
+    "TreeView",
+    "TreeViewItem",
+    "TreeViewItemCheckbox",
+    "TreeViewItemDragHandle",
+    "TreeViewItemExpander",
+    "TreeViewItemIcon",
+    "TreeViewItemLabel",
+    "TreeViewItemRow",
+    "TreeViewItemTrailing"
+   ],
+   "props": {
+    "TreeView": {
+     "size": [
+      "xs",
+      "sm"
+     ],
+     "appearance": [
+      "solid",
+      "ghost"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    }
+   },
+   "proValues": {
+    "TreeView": {
+     "size": [
+      "xs",
+      "sm"
+     ],
+     "appearance": [
+      "solid",
+      "ghost"
+     ],
+     "width": [
+      "fill",
+      "hug"
+     ]
+    }
+   }
+  }
+ ],
+ "deprecated": {
+  "Badge": {
+   "variant": {
+    "inverse": {
+     "to": "on-color"
+    },
+    "inverse-static": {
+     "to": "on-color"
+    },
+    "neutral-static": {
+     "to": "neutral",
+     "note": "wrap in className=\"light\" if the background stays light"
+    }
+   }
+  },
+  "Button": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   },
+   "variant": {
+    "inverse-light": {
+     "to": "on-color",
+     "appearance": {
+      "solid": "soft"
+     }
+    },
+    "inverse-solid": {
+     "to": "on-color"
+    },
+    "neutral-light": {
+     "to": "neutral",
+     "appearance": {
+      "solid": "soft"
+     },
+     "note": "it is the neutral soft look; for outline or ghost keep the appearance and use variant=\"neutral\""
+    },
+    "neutral-solid": {
+     "to": "neutral"
+    }
+   }
+  },
+  "ButtonGroup": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   }
+  },
+  "ButtonGroupItem": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   }
+  },
+  "ButtonLabel": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   }
+  },
+  "Calendar": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageAction": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActions.Action": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActions.Copy": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActions.Menu": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActions.Regenerate": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActions.ThumbsDown": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActions.ThumbsUp": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActionsCopy": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActionsMenu": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActionsRegenerate": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActionsThumbsDown": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "ChatMessageActionsThumbsUp": {
+   "size": {
+    "lg": {
+     "to": "md"
+    }
+   }
+  },
+  "Checkbox": {
+   "variant": {
+    "inverse": {
+     "to": "inverse",
+     "note": "on a fixed colored surface use variant=\"on-color\"; on a surface that swaps with the theme (bg-strongest) use variant=\"neutral\" inside a dark or light scope",
+     "keep": true
+    }
+   }
+  },
+  "CheckboxGroup": {
+   "placement": {
+    "left": {
+     "to": "start"
+    },
+    "right": {
+     "to": "end"
+    }
+   },
+   "variant": {
+    "danger": {
+     "to": "invalid",
+     "bare": true
+    }
+   }
+  },
+  "Chip": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   }
+  },
+  "CloseButton": {
+   "variant": {
+    "inverse": {
+     "to": "on-color",
+     "note": "on a surface that swaps with the theme (bg-strongest), keep the old look with scope=\"inverse\" on the CloseButton instead"
+    }
+   }
+  },
+  "Combobox": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Combobox.Provider": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "ComboboxProvider": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "ContextMenu": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "CreditCardInput": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "DateInput": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "DatePicker": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "DatePicker.Trigger": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "DatePickerTrigger": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Dropdown": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FabButton": {
+   "variant": {
+    "inverse": {
+     "to": "on-color",
+     "note": "on a surface that swaps with the theme (bg-strongest), use variant=\"neutral\" with scope=\"inverse\" instead"
+    }
+   }
+  },
+  "FabGroup": {
+   "placement": {
+    "left": {
+     "to": "start"
+    },
+    "right": {
+     "to": "end"
+    }
+   },
+   "variant": {
+    "inverse": {
+     "to": "on-color",
+     "note": "on a surface that swaps with the theme (bg-strongest), use variant=\"neutral\" with scope=\"inverse\" instead"
+    }
+   }
+  },
+  "Field": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FieldDescription": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FieldError": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FieldFooter": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FieldHelper": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FieldLabel": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "FieldTitle": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Input": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputGroup": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputGroupField": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputGroupKbd": {
+   "appearance": {
+    "solid": {
+     "to": "soft"
+    }
+   }
+  },
+  "InputGroupProvider": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputOTP": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputProvider": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputShell": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputStepper": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "InputTag": {
+   "chipSize": {
+    "xl": {
+     "to": "lg"
+    }
+   },
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Label": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelBlock": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelCount": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelDescription": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelIcon": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelInfoSlot": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelOptional": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "LabelRequired": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "PasswordStrength": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "PhoneInput": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Progress": {
+   "variant": {
+    "inverse": {
+     "to": "on-color",
+     "note": "on a surface that follows the theme, use variant=\"neutral\" inside a dark or light scope instead"
+    },
+    "inverse-soft": {
+     "to": "on-color"
+    },
+    "inverse-static": {
+     "to": "on-color"
+    },
+    "neutral-soft": {
+     "to": "neutral"
+    },
+    "neutral-static": {
+     "to": "neutral",
+     "note": "wrap in className=\"light\" if the background stays light"
+    }
+   }
+  },
+  "Radio": {
+   "variant": {
+    "inverse": {
+     "to": "inverse",
+     "note": "on a fixed colored surface use variant=\"on-color\"; on a surface that swaps with the theme (bg-strongest) use variant=\"neutral\" inside a dark or light scope",
+     "keep": true
+    }
+   }
+  },
+  "RadioGroup": {
+   "placement": {
+    "left": {
+     "to": "start"
+    },
+    "right": {
+     "to": "end"
+    }
+   },
+   "variant": {
+    "danger": {
+     "to": "invalid",
+     "bare": true
+    }
+   }
+  },
+  "SegmentedControl": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   }
+  },
+  "SegmentedControlItem": {
+   "size": {
+    "xl": {
+     "to": "lg"
+    }
+   }
+  },
+  "Select": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Select.Provider": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Select.Trigger": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "SelectProvider": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "SelectTrigger": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  },
+  "Spinner": {
+   "variant": {
+    "inverse": {
+     "to": "on-color",
+     "note": "on a surface that follows the theme, use variant=\"neutral\" inside a dark or light scope instead"
+    },
+    "inverse-soft": {
+     "to": "on-color"
+    },
+    "inverse-static": {
+     "to": "on-color"
+    },
+    "neutral-soft": {
+     "to": "neutral"
+    },
+    "neutral-static": {
+     "to": "neutral",
+     "note": "wrap in className=\"light\" if the background stays light"
+    }
+   }
+  },
+  "StatusBadge": {
+   "variant": {
+    "white": {
+     "to": "on-color"
+    }
+   }
+  },
+  "StepperIcon": {
+   "variant": {
+    "error": {
+     "to": "danger"
+    },
+    "neutral-light": {
+     "to": "neutral-solid",
+     "note": "neutral-solid is the solid neutral tone, a little stronger than the quiet neutral-light look; drop the variant if you want the pending look"
+    }
+   }
+  },
+  "StepperItem": {
+   "variant": {
+    "error": {
+     "to": "danger"
+    },
+    "neutral-light": {
+     "to": "neutral-solid",
+     "note": "neutral-solid is the solid neutral tone, a little stronger than the quiet neutral-light look; drop the variant if you want the pending look"
+    }
+   }
+  },
+  "StepperLine": {
+   "fillVariant": {
+    "error": {
+     "to": "danger"
+    },
+    "neutral-light": {
+     "to": "neutral-solid",
+     "note": "neutral-solid is the solid neutral tone, a little stronger than the quiet neutral-light look; drop the variant if you want the pending look"
+    }
+   },
+   "variant": {
+    "error": {
+     "to": "danger"
+    },
+    "neutral-light": {
+     "to": "neutral-solid",
+     "note": "neutral-solid is the solid neutral tone, a little stronger than the quiet neutral-light look; drop the variant if you want the pending look"
+    }
+   }
+  },
+  "Switch": {
+   "variant": {
+    "inverse": {
+     "to": "inverse",
+     "note": "on a fixed colored surface use variant=\"on-color\"; on a surface that swaps with the theme (bg-strongest) use variant=\"neutral\" inside a dark or light scope",
+     "keep": true
+    }
+   }
+  },
+  "SwitchGroup": {
+   "placement": {
+    "left": {
+     "to": "start"
+    },
+    "right": {
+     "to": "end"
+    }
+   },
+   "variant": {
+    "inverse": {
+     "to": "inverse",
+     "note": "on a fixed colored surface use variant=\"on-color\"; on a surface that swaps with the theme (bg-strongest) use variant=\"neutral\" inside a dark or light scope",
+     "keep": true
+    }
+   }
+  },
+  "TabMenu": {
+   "indicator": {
+    "left": {
+     "to": "start"
+    }
+   },
+   "layout": {
+    "vertical-line": {
+     "to": "horizontal-line",
+     "note": "keeps the old look only while written; use layout=\"horizontal-line\" iconPosition=\"top\""
+    }
+   }
+  },
+  "Tabs": {
+   "indicator": {
+    "left": {
+     "to": "start"
+    }
+   },
+   "layout": {
+    "vertical-line": {
+     "to": "horizontal-line",
+     "note": "keeps the old look only while written; use layout=\"horizontal-line\" iconPosition=\"top\""
+    }
+   }
+  },
+  "Textarea": {
+   "size": {
+    "xs": {
+     "to": "sm"
+    }
+   }
+  }
+ },
+ "renamed": {
+  "Calendar": {
+   "appearance": {
+    "to": "variant"
+   }
+  },
+  "Combobox": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "Combobox.Provider": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "ComboboxProvider": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "FilterBar": {
+   "variant": {
+    "to": "layout"
+   }
+  },
+  "InputOTP": {
+   "variant": {
+    "to": "appearance",
+    "values": {
+     "outline": "outline",
+     "filled": "soft"
+    }
+   }
+  },
+  "InputStepper": {
+   "variant": {
+    "to": "layout"
+   }
+  },
+  "Pagination": {
+   "variant": {
+    "to": "layout"
+   }
+  },
+  "Select": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "Select.Provider": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "Select.Trigger": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "SelectProvider": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "SelectTrigger": {
+   "variant": {
+    "to": "width",
+    "values": {
+     "default": "fill",
+     "compact": "hug"
+    }
+   }
+  },
+  "Separator": {
+   "direction": {
+    "to": "orientation"
+   }
+  },
+  "TabMenu": {
+   "variant": {
+    "to": "layout",
+    "lookChange": {
+     "value": "horizontal-line",
+     "unless": "indicator",
+     "note": "now draws the bottom line, like the default (the 1.x Pro look had none; only the deprecated variant keeps it until a future major version removes it)"
+    }
+   }
+  },
+  "Tabs": {
+   "variant": {
+    "to": "layout",
+    "lookChange": {
+     "value": "horizontal-line",
+     "unless": "indicator",
+     "note": "now draws the bottom line, like the default (the 1.x Pro look had none; only the deprecated variant keeps it until a future major version removes it)"
+    }
+   }
+  }
+ }
+}

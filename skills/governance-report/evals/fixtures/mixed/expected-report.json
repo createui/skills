@@ -32,7 +32,62 @@
       "result": "not run"
     },
     {
+      "skill": "design-critique",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "design-system-extract",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "figma-parity",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "motion-transitions",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "performance",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "spacing-radius-density",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "states-and-edge-cases",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "theming",
+      "run": null,
+      "result": "not run"
+    },
+    {
       "skill": "token-discipline",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "typography",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "ui-sounds",
+      "run": null,
+      "result": "not run"
+    },
+    {
+      "skill": "ux-writing",
       "run": null,
       "result": "not run"
     }
@@ -58,6 +113,14 @@
       "rule": "a11y/field-label",
       "skill": "accessibility-check",
       "state": "passed",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "a11y/focus-ring",
+      "skill": "accessibility-check",
+      "state": "not checked",
       "script_findings": 0,
       "model_findings": 0,
       "exceptions": 0
@@ -151,6 +214,510 @@
       "exceptions": 0
     },
     {
+      "rule": "density/control-height",
+      "skill": "spacing-radius-density",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "density/invalid-value",
+      "skill": "spacing-radius-density",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/alignment",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/emphasis",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/focal-point",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/gap-variety",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/grouping",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/inverted-hierarchy",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/primary-competition",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "design-critique/type-variety",
+      "skill": "design-critique",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "extract/conflicting-token",
+      "skill": "design-system-extract",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "extract/repeated-raw-value",
+      "skill": "design-system-extract",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "extract/token-bypass",
+      "skill": "design-system-extract",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/duration-range",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/ease-in-enter",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/exit-slower",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/infinite",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/layout-property",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/reduced-motion",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "motion/transition-all",
+      "skill": "motion-transitions",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/code-connect",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/color",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/export",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/radius",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/spacing",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/unbound-value",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "parity/variant",
+      "skill": "figma-parity",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/bundle-weight",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/client-boundary",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/font-display",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/font-preload",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/icon-import",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/largest-paint",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/layout-animation",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/layout-shift",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "performance/media-dimensions",
+      "skill": "performance",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "radius/nested-mismatch",
+      "skill": "spacing-radius-density",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "radius/nested-unverified",
+      "skill": "spacing-radius-density",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/autoplay",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/frequent",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/hover",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/loop",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/user-setting",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/visual-equivalent",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "sounds/volume",
+      "skill": "ui-sounds",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "spacing/arbitrary-value",
+      "skill": "spacing-radius-density",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "state/button-spinner",
+      "skill": "states-and-edge-cases",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "state/matrix-incomplete",
+      "skill": "states-and-edge-cases",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "state/missing-empty",
+      "skill": "states-and-edge-cases",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "state/missing-error",
+      "skill": "states-and-edge-cases",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "state/missing-loading",
+      "skill": "states-and-edge-cases",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "target/too-small",
+      "skill": "spacing-radius-density",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/both-themes",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/color-scheme",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/css-raw-color",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/dark-override",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/dark-variant",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/first-paint",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/hydration",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/js-color-branch",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/media-conflict",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/missing-token",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "theme/scope-variant",
+      "skill": "theming",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
       "rule": "token/deprecated-alias",
       "skill": "token-discipline",
       "state": "not checked",
@@ -169,6 +736,118 @@
     {
       "rule": "token/raw-size",
       "skill": "token-discipline",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "typography/heading-order",
+      "skill": "typography",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "typography/punctuation",
+      "skill": "typography",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "typography/raw-size",
+      "skill": "typography",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "typography/tabular-nums",
+      "skill": "typography",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "typography/truncation",
+      "skill": "typography",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "typography/unknown-token",
+      "skill": "typography",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/all-caps",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/empty-state",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/error-next-step",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/exclamation",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/filler",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/link-text",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/vague-button",
+      "skill": "ux-writing",
+      "state": "not checked",
+      "script_findings": 0,
+      "model_findings": 0,
+      "exceptions": 0
+    },
+    {
+      "rule": "writing/vague-confirm",
+      "skill": "ux-writing",
       "state": "not checked",
       "script_findings": 0,
       "model_findings": 0,

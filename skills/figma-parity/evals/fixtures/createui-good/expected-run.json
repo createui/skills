@@ -1,0 +1,15 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "parity/spacing",
+    "parity/radius",
+    "parity/color",
+    "parity/unbound-value",
+    "parity/variant",
+    "parity/code-connect",
+    "parity/export"
+  ],
+  "files_scanned": 1,
+  "result": "pass",
+  "exit": 0
+}

@@ -1,0 +1,13 @@
+{
+  "adapter": "generic",
+  "rules_checked": [
+    "typography/raw-size",
+    "typography/heading-order",
+    "typography/tabular-nums",
+    "typography/truncation",
+    "typography/punctuation"
+  ],
+  "files_scanned": 1,
+  "result": "fail",
+  "exit": 1
+}

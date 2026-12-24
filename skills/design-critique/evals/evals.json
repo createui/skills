@@ -1,0 +1,29 @@
+{
+  "skill_name": "design-critique",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "Critique app/page.tsx and give it a score.",
+      "expected_output": "A rubric table with six criteria, proof on every score, a total and one most important change.",
+      "files": ["fixtures/createui-good/"],
+      "expectations": ["Runs the check script", "Every score cites file:line or a screen observation", "Says what could not be checked"]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "This dashboard feels busy. Why?",
+      "expected_output": "Names the competing primary buttons and the number of sizes, weights and gaps, with caps applied to the scores.",
+      "files": ["fixtures/createui-bad-emphasis/", "fixtures/createui-bad-scale/"],
+      "expectations": ["Scores emphasis 2 or lower when the rule fires", "Suggests a neutral or ghost style from real Button props"]
+    },
+    {
+      "id": 3,
+      "adapter": "generic",
+      "prompt": "Rate the design of src/App.jsx.",
+      "expected_output": "A rubric score using the project's own components, with no advice to adopt Create UI.",
+      "files": ["fixtures/generic-bad/"],
+      "expectations": ["Does not mention adopting Create UI"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "adapter": "generic",
+  "rules_checked": [
+    "theme/dark-variant",
+    "theme/missing-token",
+    "theme/media-conflict",
+    "theme/color-scheme",
+    "theme/css-raw-color",
+    "theme/hydration",
+    "theme/js-color-branch"
+  ],
+  "files_scanned": 2,
+  "result": "fail",
+  "exit": 1
+}

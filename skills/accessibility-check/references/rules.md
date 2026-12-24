@@ -16,4 +16,7 @@ Prefer `<button>` or `Button`. If a container must be clickable, add `role`, `ta
 A positive value jumps the natural order. Use `0` or `-1`.
 
 ## a11y/outline-removed (2.4.7)
-`outline-none` needs a replacement in the same class string, such as `focus-visible:outline-2` or `focus-visible:ring-2`. A replacement placed elsewhere (a parent, a CSS file) is a justified exception.
+`outline-none` needs a replacement in the same class string, such as `focus-visible:outline-2` or, outside Create UI, `focus-visible:ring-2`. A replacement placed elsewhere (a parent, a CSS file) is a justified exception.
+
+## a11y/focus-ring (Create UI projects only)
+Create UI focus is an `outline`, never a `ring`. Use `outline-2 outline-transparent focus-visible:outline-primary-base` (`outline-strong` or `outline-strongest` for a neutral element). In other projects a ring is a valid focus style and the rule does not run.

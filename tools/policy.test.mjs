@@ -309,3 +309,64 @@ test('color-family replacement column names only real tokens', () => {
   assert.ok(names.length >= 4, `only ${names.length} names read`)
   assert.deepEqual(names.filter((n) => !Object.hasOwn(data.semantic, n)), [])
 })
+
+// Scale tables live in createui-tokens.json (generated from the product) or, for plain Tailwind, in
+// tailwind-defaults.mjs. A copy typed into a script goes stale without anyone noticing.
+// The names come from the token data, so a new step or role is covered without editing this rule.
+const scaleData = JSON.parse(fs.readFileSync(path.join(repoRoot, 'shared/data/createui-tokens.json'), 'utf8'))
+const SCALE_GROUPS = ['radius_steps', 'role_radius', 'duration_ms', 'font_size', 'spacing', 'radius']
+const SCALE_KEY = `(?:${[...new Set(SCALE_GROUPS.flatMap((g) => Object.keys(scaleData[g])))].join('|')}|h[1-6])`
+const SIZE_NAME = `(?:${[...new Set([...Object.keys(scaleData.radius_steps), ...Object.keys(scaleData.font_size).map((n) => n.split('-').pop())])].join('|')})`
+function scaleTables(source) {
+  const key = `(?:(?:text|rounded)-|--(?:radius|duration)-)?${SCALE_KEY}`
+  // key: 2, key: '2px', key: [2], ['key', 2] (Map entries need the quoted key).
+  const value = `\\s*\\[?\\s*['"\`]?\\d`
+  const pairs = source.match(new RegExp(`(?<![\\w.-])(?:(['"\`])${key}\\1\\s*[:,]|${key}\\s*:)${value}`, 'g')) ?? []
+  const lists = source.match(new RegExp(`(['"\`])${SIZE_NAME}(?: ${SIZE_NAME}){2,}\\1`, 'g')) ?? []
+  return [...(pairs.length >= 3 ? [`${pairs.length} scale values`] : []), ...lists.map((l) => `name list ${l}`)]
+}
+
+test('no script keeps its own copy of a scale table', () => {
+  const bad = scriptFiles
+    .filter((p) => path.basename(p) !== 'tailwind-defaults.mjs')
+    .flatMap((p) => scaleTables(fs.readFileSync(p, 'utf8')).map((v) => `${rel(p)}: ${v}`))
+  assert.deepEqual(bad, [])
+})
+
+test('the scale table rule sees every shape the old tables had', () => {
+  for (const bad of ["{ xs: 2, sm: 4, md: 6 }", "{ 'control-12': 2, 'control-16': 4, item: 8, 'surface-sm': 12 }", "family('display', 'xl:64 lg:52 md:40')", "sizes('body', 'xl lg md')", '{ instant: 100, fast: 150, base: 200 }', "new Map([['xs', 2], ['sm', 4], ['md', 6]])", "{ xs: '2px', sm: '4px', md: '6px' }", '{ xs: [2], sm: [4], md: [6] }', "{ 'text-body-md': 16, 'text-body-sm': 14, 'text-body-xs': 12 }", "{ 'slider-xs': 3, 'slider-sm': 4, 'track-thin': 9999 }", "{ 'track-thick-12': 4, 'track-thumb-12': 2, 'prompt-input-inset-8': 14 }", ':root { --radius-xs: 2px; --radius-sm: 4px; --radius-md: 6px; }']) {
+    assert.ok(scaleTables(bad).length, bad)
+  }
+  assert.deepEqual(scaleTables('{ sizes: 5, weights: 3, gaps: 4 }'), [])
+})
+
+// The reference pages repeat some values for the reader; they must say what the data says.
+test('rules.md tables match the token data', () => {
+  const data = JSON.parse(fs.readFileSync(path.join(repoRoot, 'shared/data/createui-tokens.json'), 'utf8'))
+  const read = (skill) => fs.readFileSync(path.join(repoRoot, 'skills', skill, 'references/rules.md'), 'utf8')
+
+  const durations = [...read('motion-transitions').matchAll(/^\| `--duration-([a-z]+)` \| (\d+)ms/gm)].map((m) => [m[1], Number(m[2])])
+  assert.deepEqual(Object.fromEntries(durations), data.duration_ms)
+
+  const rows = read('typography').split('\n').filter((l) => /^\| [a-z ]+ \| `text-/.test(l))
+  const types = rows.flatMap((row) => [...row.matchAll(/`text-([a-z-]+)-\{([a-z0-9,]+)\}`/g)].flatMap((m) => m[2].split(',').map((s) => `${m[1]}-${s}`)))
+  for (let n = 1; n <= 6; n++) types.push(`heading-h${n}`)
+  assert.deepEqual(types.filter((t) => !Object.hasOwn(data.font_size, t)), [])
+  // A size the table leaves out has to be a deprecated one.
+  assert.deepEqual(Object.keys(data.font_size).filter((t) => !types.includes(t) && !Object.hasOwn(data.deprecated_typography, t)), [])
+
+  const line = read('spacing-radius-density').split('\n').find((l) => l.startsWith('Values are desktop values'))
+  // Each pattern states how many values it must read, so a reworded line cannot pass by matching nothing.
+  const steps = [...line.matchAll(/`(?:rounded-)?(none|[0-9]?[a-z]{2})` (\d+)/g)]
+  assert.ok(steps.length >= 10, `only ${steps.length} radius steps read`)
+  for (const [, name, value] of steps) assert.equal(Number(value), data.radius_steps[name], `rounded-${name}`)
+  const roles = [...line.matchAll(/`rounded-(item|section)` (\d+)/g)]
+  assert.equal(roles.length, 2, 'item and section roles read')
+  for (const [, name, value] of roles) assert.equal(Number(value), data.role_radius[name], `rounded-${name}`)
+  const control = /`rounded-control-\{12\.\.64\}` ([\d, ]+)/.exec(line)
+  assert.ok(control, 'control role list read')
+  assert.deepEqual(control[1].split(',').map(Number), Object.keys(data.role_radius).filter((k) => k.startsWith('control-')).map((k) => data.role_radius[k]))
+  const surface = /`rounded-surface-sm\|md\|lg` (\d+), (\d+), (\d+)/.exec(line)
+  assert.ok(surface, 'surface role list read')
+  assert.deepEqual(surface.slice(1).map(Number), ['sm', 'md', 'lg'].map((n) => data.role_radius[`surface-${n}`]))
+})

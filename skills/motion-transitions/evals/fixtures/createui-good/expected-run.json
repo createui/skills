@@ -1,0 +1,15 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "motion/transition-all",
+    "motion/layout-property",
+    "motion/reduced-motion",
+    "motion/duration-range",
+    "motion/exit-slower",
+    "motion/ease-in-enter",
+    "motion/infinite"
+  ],
+  "files_scanned": 2,
+  "result": "pass",
+  "exit": 0
+}

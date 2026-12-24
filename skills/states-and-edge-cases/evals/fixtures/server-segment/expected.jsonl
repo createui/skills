@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"states-and-edge-cases","rule":"state/missing-error","status":"fail","severity":"error","source":"script","file":"app/posts/page.tsx","line":2,"col":23,"evidence":"fetch with no error branch","expected":"InlineAlert variant=\"danger\" with a retry action","ref":"cui:states","adapter":"createui"}

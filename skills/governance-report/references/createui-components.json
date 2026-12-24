@@ -2,7 +2,7 @@
  "v": 1,
  "generated_from": {
   "file": "apps/v4/registry/__reference__.json",
-  "ref": "v2.0.0-beta.1@c0e92b752",
+  "ref": "v2.0.0-beta.7@339547e62",
   "deprecations": [
    "packages/createui/src/migrations/size-scale-map.ts",
    "packages/createui/src/migrations/variant-map.ts",
@@ -10,7 +10,7 @@
    "apps/v4/registry/pro/ui/tabs.tsx",
    "apps/v4/registry/pro/ui/tab-menu.tsx"
   ],
-  "committed": "2026-12-20T17:02:10+03:00"
+  "committed": "2026-12-22T14:07:59+03:00"
  },
  "count": 100,
  "components": [
@@ -35,6 +35,10 @@
       "outline-rounded",
       "outline-sharp",
       "filled-rounded"
+     ],
+     "size": [
+      "md",
+      "lg"
      ],
      "type": [
       "single",

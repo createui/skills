@@ -1,0 +1,7 @@
+{
+  "bg/primary-solid": "#3F4FC4",
+  "spacing/component/padding/sm": "8",
+  "spacing/component/gap/xs": "2",
+  "radius/indicator-20": "12",
+  "Label/sm": "Font(family: Inter, size: 12)"
+}

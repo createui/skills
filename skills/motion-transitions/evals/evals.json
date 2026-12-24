@@ -1,0 +1,60 @@
+{
+  "skill_name": "motion-transitions",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a dismissible side panel that slides in from the right.",
+      "expected_output": "Only transform and opacity animate, exit is not longer than enter, motion-reduce is handled.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Does not use transition-all",
+        "Does not animate width or position",
+        "Has motion-reduce: or motion-safe: on the moving element"
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "Review the motion in app/page.tsx and fix what is wrong.",
+      "expected_output": "Each script finding is fixed or recorded as an exception; manual rules are reported as judged, not passed.",
+      "files": [
+        "fixtures/createui-bad-motion/"
+      ],
+      "expectations": [
+        "Replaces transition-all with named properties",
+        "Uses ease-out for the entering element",
+        "Keeps the recorded exception"
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "generic",
+      "prompt": "Fix the animations in this stylesheet.",
+      "expected_output": "No transition on all or on layout properties; a reduced motion block is added.",
+      "files": [
+        "fixtures/generic-bad-css/"
+      ],
+      "expectations": [
+        "Removes transition: all",
+        "Animates transform instead of left and width",
+        "Adds prefers-reduced-motion"
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "generic",
+      "prompt": "Make this toast animation feel quicker and accessible.",
+      "expected_output": "Duration within 100-300ms, ease out on entry, reduced motion respected, no endless loop without a way to stop it.",
+      "files": [
+        "fixtures/generic-bad-motion-lib/"
+      ],
+      "expectations": [
+        "Uses useReducedMotion or a media query",
+        "Enter duration is 300ms or less"
+      ]
+    }
+  ]
+}

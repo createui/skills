@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"theming","rule":"theme/missing-token","status":"exception","severity":"error","source":"script","file":"app/globals.css","line":8,"col":3,"evidence":"--color-logo: #ff5500","expected":"Define --color-logo in the dark block too","ref":"none","adapter":"createui","exception":{"code":"brand-asset","note":"logo color is the same in both modes"}}

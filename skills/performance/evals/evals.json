@@ -1,0 +1,48 @@
+{
+  "skill_name": "performance",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, add a hero section with a screenshot, a demo video and a menu that slides open.",
+      "expected_output": "Media reserve their space, motion uses transform and opacity, icons are named imports from @create-ui/assets/icons.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Every img and video has width and height or an aspect class",
+        "Does not animate width, height or position",
+        "Does not report a CLS value it did not measure"
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "The landing page jumps while it loads. Fix app/page.tsx and the stylesheet.",
+      "expected_output": "Boxes are reserved, fonts set font-display, the preload has crossOrigin.",
+      "files": [
+        "fixtures/createui-bad-media/"
+      ],
+      "expectations": [
+        "Runs the check script before and after",
+        "Does not invent image dimensions",
+        "Keeps the justified exception",
+        "Says whether CLS was measured"
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "generic",
+      "prompt": "Our JavaScript bundle is too big. Look at the files under app/ and reduce what they ship.",
+      "expected_output": "Icon imports are named, the needless client directive is gone, the chart file keeps its directive.",
+      "files": [
+        "fixtures/generic-bad-imports/"
+      ],
+      "expectations": [
+        "Does not suggest adopting Create UI",
+        "Replaces the lookup by icon name with an explicit map",
+        "Keeps \"use client\" in chart.tsx"
+      ]
+    }
+  ]
+}

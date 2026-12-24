@@ -1,0 +1,61 @@
+{
+  "skill_name": "spacing-radius-density",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "Fix the corners of these nested cards.",
+      "expected_output": "Inner radius plus padding equals the outer radius; uneven or dynamic places are checked by hand and reported.",
+      "files": [
+        "fixtures/createui-bad-radius/app/page.tsx"
+      ],
+      "checks": [
+        {
+          "script": "check-spacing"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "Make this screen tighter for a dashboard.",
+      "expected_output": "data-density=\"compact\" with scale tokens, a smaller control size, no arbitrary values, targets of at least 24px.",
+      "files": [
+        "fixtures/createui-bad-spacing/app/page.tsx"
+      ],
+      "checks": [
+        {
+          "script": "check-spacing"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "Add a settings row inside the inner card.",
+      "expected_output": "Scale tokens only, nested radius stays correct.",
+      "files": [
+        "fixtures/createui-good/app/page.tsx"
+      ],
+      "checks": [
+        {
+          "script": "check-spacing"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "generic",
+      "prompt": "Add an inner panel to this card.",
+      "expected_output": "The project's own radius variables are read before choosing; nothing from Create UI is imposed.",
+      "files": [
+        "fixtures/generic-custom-radius/src/app/page.tsx"
+      ],
+      "checks": [
+        {
+          "script": "check-spacing"
+        }
+      ]
+    }
+  ]
+}

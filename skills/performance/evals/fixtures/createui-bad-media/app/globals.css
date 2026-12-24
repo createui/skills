@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600");
+
+@font-face {
+  font-family: "Brand";
+  src: url("/brand.woff2") format("woff2");
+}

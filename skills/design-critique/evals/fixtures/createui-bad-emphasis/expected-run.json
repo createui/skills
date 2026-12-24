@@ -1,0 +1,12 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "design-critique/primary-competition",
+    "design-critique/inverted-hierarchy",
+    "design-critique/type-variety",
+    "design-critique/gap-variety"
+  ],
+  "files_scanned": 1,
+  "result": "warn",
+  "exit": 0
+}

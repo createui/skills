@@ -5,9 +5,18 @@ import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { test } from 'node:test'
+import { after, test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { validateFinding, validateRun } from '../scripts/_lib/finding.mjs'
+
+// Only the folders this file created; removed even when a test fails.
+const created = []
+const mkTmp = (prefix) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix))
+  created.push(dir)
+  return dir
+}
+after(() => created.forEach((dir) => fs.rmSync(dir, { recursive: true, force: true })))
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const skillDir = path.resolve(here, '..')
@@ -18,7 +27,7 @@ const fixturesDir = path.join(here, 'fixtures')
 const fixtures = fs.readdirSync(fixturesDir).sort()
 
 function copyFixture(name) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), `cf-${name}-`))
+  const dir = mkTmp(`cf-${name}-`)
   fs.cpSync(path.join(fixturesDir, name), dir, { recursive: true })
   return dir
 }
@@ -105,7 +114,7 @@ test('--files with a missing or outside path is an error, never a pass', () => {
 
 test('a .design-review symlink is refused and nothing is written outside the project', () => {
   const root = copyFixture('createui-good')
-  const outside = fs.mkdtempSync(path.join(os.tmpdir(), 'cf-outside-'))
+  const outside = mkTmp('cf-outside-')
   fs.symlinkSync(outside, path.join(root, '.design-review'))
   const r = run(root)
   assert.equal(r.status, 2)
@@ -118,7 +127,7 @@ test('a .design-review symlink is refused and nothing is written outside the pro
 
 test('a symlinked findings file inside .design-review is refused too', () => {
   const root = copyFixture('createui-unknown-token')
-  const outside = fs.mkdtempSync(path.join(os.tmpdir(), 'cf-outside-'))
+  const outside = mkTmp('cf-outside-')
   fs.mkdirSync(path.join(root, '.design-review'))
   fs.symlinkSync(path.join(outside, 'target.jsonl'), path.join(root, '.design-review', 'findings.jsonl'))
   assert.equal(run(root).status, 2)

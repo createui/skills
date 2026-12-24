@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+
+.dark {
+  --color-banner: var(--color-banner-dark);
+}

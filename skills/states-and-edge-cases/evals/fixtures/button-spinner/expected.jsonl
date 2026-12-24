@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"states-and-edge-cases","rule":"state/button-spinner","status":"fail","severity":"error","source":"script","file":"app/save.tsx","line":4,"col":19,"evidence":"hand-rolled spinner inside <Button>","expected":"<Button loading={pending}>","ref":"cui:states","adapter":"createui"}

@@ -1,0 +1,9 @@
+{
+  "component": "Card",
+  "mode": "dark",
+  "code": [
+    "src/Card.jsx"
+  ],
+  "variables": "figma-parity/card.variables.json",
+  "context": "figma-parity/card.context.txt"
+}

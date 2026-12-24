@@ -1,0 +1,16 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "writing/link-text",
+    "writing/vague-button",
+    "writing/vague-confirm",
+    "writing/error-next-step",
+    "writing/empty-state",
+    "writing/exclamation",
+    "writing/all-caps",
+    "writing/filler"
+  ],
+  "files_scanned": 1,
+  "result": "warn",
+  "exit": 0
+}

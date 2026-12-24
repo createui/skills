@@ -1,0 +1,11 @@
+<frame id="1:2" name="Badge">
+  <symbol id="1:3" name="Variant=Primary, Appearance=Solid, Size=sm, Shape=Rounded, State=Default" />
+  <symbol id="1:4" name="Variant=Primary, Appearance=Solid, Size=md, Shape=Rounded, State=Default" />
+  <symbol id="1:5" name="Variant=Primary, Appearance=Outline, Size=sm, Shape=Rounded, State=Default" />
+  <symbol id="1:6" name="Variant=Primary, Appearance=Outline, Size=md, Shape=Rounded, State=Default" />
+  <symbol id="1:7" name="Variant=Neutral, Appearance=Solid, Size=sm, Shape=Rounded, State=Default" />
+  <symbol id="1:8" name="Variant=Neutral, Appearance=Solid, Size=md, Shape=Rounded, State=Default" />
+  <symbol id="1:9" name="Variant=Neutral, Appearance=Outline, Size=sm, Shape=Rounded, State=Default" />
+  <symbol id="1:10" name="Variant=Neutral, Appearance=Outline, Size=md, Shape=Rounded, State=Default" />
+  <symbol id="1:11" name="Variant=Primary, Appearance=Solid, Size=lg, Shape=Pill, State=Hover" />
+</frame>

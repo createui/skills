@@ -1,0 +1,34 @@
+{
+  "files": {
+    "app/users.tsx": {
+      "empty": {
+        "status": "handled",
+        "evidence": "fixture"
+      },
+      "loading": {
+        "status": "handled",
+        "evidence": "fixture"
+      },
+      "error": {
+        "status": "handled",
+        "evidence": "fixture"
+      },
+      "disabled": {
+        "status": "handled",
+        "evidence": "fixture"
+      },
+      "long-text": {
+        "status": "handled",
+        "evidence": "fixture"
+      },
+      "large-data": {
+        "status": "handled",
+        "evidence": "fixture"
+      },
+      "partial-data": {
+        "status": "handled",
+        "evidence": "fixture"
+      }
+    }
+  }
+}

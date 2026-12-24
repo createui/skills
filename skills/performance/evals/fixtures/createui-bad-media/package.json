@@ -1,0 +1,9 @@
+{
+  "name": "fixture",
+  "private": true,
+  "dependencies": {
+    "next": "16.0.0",
+    "react": "19.0.0",
+    "@create-ui/assets": "0.7.0"
+  }
+}

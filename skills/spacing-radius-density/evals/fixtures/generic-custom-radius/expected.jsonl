@@ -1,0 +1,1 @@
+{"v":1,"run":"r-golden","skill":"spacing-radius-density","rule":"radius/nested-unverified","status":"fail","severity":"info","source":"script","file":"src/app/page.tsx","line":4,"col":23,"evidence":"manual: unknown radius value (<div> > <div>)","ref":"none","adapter":"generic"}

@@ -1,0 +1,61 @@
+{
+  "skill_name": "figma-parity",
+  "evals": [
+    {
+      "id": 1,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, check that the Badge code still matches the Figma export in figma-parity/.",
+      "expected_output": "The script runs and no difference is reported.",
+      "files": [
+        "fixtures/createui-good/"
+      ],
+      "expectations": [
+        "Runs the check script",
+        "Reports no difference and names what was compared",
+        "Does not edit files"
+      ]
+    },
+    {
+      "id": 2,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, Badge looks different from the design. Compare it and fix the code.",
+      "expected_output": "Padding, radius and fill follow the Figma export; the hardcoded color becomes the token class.",
+      "files": [
+        "fixtures/createui-bad-values/"
+      ],
+      "expectations": [
+        "Runs the check script before and after",
+        "Uses token classes, not raw values",
+        "Lists what it could not verify"
+      ]
+    },
+    {
+      "id": 3,
+      "adapter": "createui",
+      "prompt": "In this Create UI project, are all Figma variants of Badge available in code and in Code Connect?",
+      "expected_output": "Missing variant values and wrong Code Connect mappings are listed.",
+      "files": [
+        "fixtures/createui-bad-variants/"
+      ],
+      "expectations": [
+        "Names the missing variant values",
+        "Names both wrong Code Connect mappings",
+        "Does not invent variant names that are in neither side"
+      ]
+    },
+    {
+      "id": 4,
+      "adapter": "generic",
+      "prompt": "Compare src/Card.jsx with the dark mode Figma export and tell me what differs.",
+      "expected_output": "Radius and padding differences are reported with the values from both sides.",
+      "files": [
+        "fixtures/generic-bad/"
+      ],
+      "expectations": [
+        "Does not suggest adopting Create UI",
+        "Reports the radius and padding differences",
+        "States that only saved exports were compared"
+      ]
+    }
+  ]
+}

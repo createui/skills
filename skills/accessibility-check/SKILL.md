@@ -34,6 +34,7 @@ Script paths assume the skill is installed in `.claude/skills/`. If your agent k
 | `a11y/click-non-interactive` | error | 2.1.1 | `onClick` on a `div`, `span` or similar without role, `tabIndex` and a key handler |
 | `a11y/positive-tabindex` | error | 2.4.3 | `tabIndex` above 0 |
 | `a11y/outline-removed` | warn | 2.4.7 | Outline removed with no focus style in the same class string |
+| `a11y/focus-ring` | warn | | Create UI projects only: focus drawn with `ring-*` instead of `outline-*` |
 
 The script stays quiet when it cannot be sure: spread props, `asChild`, an `id` on a field and expressions as button content. Details: `references/rules.md`.
 

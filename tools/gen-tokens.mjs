@@ -39,13 +39,17 @@ export async function loadSources(dir) {
     texts[f] = buf.toString('utf8')
   }
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'gen-tokens-'))
-  for (const f of TS_FILES) {
-    const text = f === 'tokens.ts' ? texts[f].replace(/from\s*(["'])[^"']*color-map\1/, 'from "./color-map.ts"') : texts[f]
-    fs.writeFileSync(path.join(tmp, f), text)
+  try {
+    for (const f of TS_FILES) {
+      const text = f === 'tokens.ts' ? texts[f].replace(/from\s*(["'])[^"']*color-map\1/, 'from "./color-map.ts"') : texts[f]
+      fs.writeFileSync(path.join(tmp, f), text)
+    }
+    const load = (f) => import(pathToFileURL(path.join(tmp, f)).href)
+    const [tokens, colorMap, spacing, typography, rounded] = await Promise.all(TS_FILES.map(load))
+    return { modules: { tokens, colorMap, spacing, typography, rounded }, globalsCss: texts['globals.css'], hashes }
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true })
   }
-  const load = (f) => import(pathToFileURL(path.join(tmp, f)).href)
-  const [tokens, colorMap, spacing, typography, rounded] = await Promise.all(TS_FILES.map(load))
-  return { modules: { tokens, colorMap, spacing, typography, rounded }, globalsCss: texts['globals.css'], hashes }
 }
 
 // First `:root { ... }` block of globals.css (the theme aliases live there; later blocks are mode overrides).
@@ -130,6 +134,37 @@ function buildDeprecatedTypography(tokens) {
   return sortedObject(Object.entries(out))
 }
 
+// Scale tables the skills need, read from the product CSS. An empty group is an error: the CSS layout
+// changed and the skills would silently measure nothing.
+function parseScales(css) {
+  const text = css.replace(/\/\*[\s\S]*?\*\//g, '')
+  // The first definition wins: reduced motion and breakpoint overrides come later in the file.
+  const firsts = (source, re, value) => {
+    const out = {}
+    for (const m of source.matchAll(re)) out[m[1]] ??= value(m[2])
+    return out
+  }
+  const shape = /:root,\s*\[data-shape="rounded"\]\s*\{([^}]*)\}/.exec(text)?.[1] ?? ''
+  const overrides = {}
+  for (const [, utility, name, target] of text.matchAll(/--(text|border|divide|outline|ring)-color-([a-z0-9-]+):\s*var\(--color-([a-z0-9-]+)\)/g)) {
+    if (name === target) continue
+    const key = `${utility === 'text' ? 'text' : 'border'}:${name}`
+    if (overrides[key] && overrides[key] !== target) throw new Error(`utility color ${key} points at both ${overrides[key]} and ${target}`)
+    overrides[key] = target
+  }
+  const groups = {
+    radius_steps: firsts(text, /--radius-(none|xs|sm|md|lg|xl|[2-9]xl|full):\s*(\d+(?:\.\d+)?)px/g, Number),
+    role_radius: firsts(shape, /--radius-([a-z0-9-]+):\s*(\d+(?:\.\d+)?)px/g, Number),
+    duration_ms: firsts(text, /--duration-([a-z]+):\s*(\d+)ms/g, Number),
+    utility_color_overrides: overrides,
+  }
+  for (const [name, group] of Object.entries(groups)) {
+    if (!Object.keys(group).length) throw new Error(`globals.css: no ${name} found`)
+    groups[name] = sortedObject(Object.entries(group))
+  }
+  return groups
+}
+
 export function buildTokens(sources, ref) {
   const { tokens, colorMap, spacing, typography, rounded } = sources.modules
   const scales = tokens.primitiveScales
@@ -171,6 +206,7 @@ export function buildTokens(sources, ref) {
     spacing: sortedObject(Object.entries(spacing.TOKENS).map(([n, d]) => [n, triple(d.value, BASE_UNIT)])),
     radius: sortedObject(Object.entries(rounded.TOKENS).map(([n, d]) => [n, triple(d.value)])),
     font_size: fontSize,
+    ...parseScales(sources.globalsCss),
     color_utility_prefixes: [...colorMap.COLOR_UTILITY_PREFIXES],
     generated_from: { ref, sources: sortedObject(Object.entries(sources.hashes)) },
   }

@@ -14,6 +14,8 @@ import { NOT_AUTHORED, insideRoot, walkFiles } from './_lib/walk.mjs'
 const SKILL = 'accessibility-check'
 const SKILL_VERSION = '0.1.0'
 const OWN_RULES = ['a11y/img-alt', 'a11y/control-name', 'a11y/field-label', 'a11y/click-non-interactive', 'a11y/positive-tabindex', 'a11y/outline-removed']
+// Create UI draws focus with outline-*; elsewhere a ring is a fine focus style, so this rule runs for that adapter only.
+const CREATEUI_RULES = ['a11y/focus-ring']
 
 function parseArgs(argv) {
   const o = { root: '.', files: [], adapter: 'auto', run: null, format: 'jsonl' }
@@ -120,6 +122,9 @@ const FIELDS = new Set(['input', 'textarea', 'select', 'Input', 'Textarea', 'Sel
 const WRAPPERS = new Set(['label', 'Label', 'Field', 'FormControl', 'FormItem'])
 const STATIC = new Set(['div', 'span', 'li', 'td', 'tr', 'p', 'section'])
 const REMOVES = /^(?:[\w-]+:)*outline-(?:none|hidden|0)$/
+// A ring drawn by a focus variant (focus-visible:ring-2, group-focus:ring). ring-0, ring-none, ring-transparent and ring-offset-* draw none,
+// and Create UI uses inset-ring for borders, not for focus.
+const FOCUS_RING = /^(?=.*focus[^\s]*:)(?:.*:)?!?ring(?:-(?!(?:0|none|transparent)!?$|offset)[\w./%()[\]:#,-]+)?!?$/
 
 // ---- per-file analysis ------------------------------------------------------
 function analyzeFile({ file, text, base }) {
@@ -162,6 +167,8 @@ function analyzeFile({ file, text, base }) {
 
   for (const lit of literals(text)) {
     const classes = lit[0].slice(1, -1).split(/\s+/)
+    const ring = base.adapter === 'createui' && classes.find((c) => FOCUS_RING.test(c))
+    if (ring) push('a11y/focus-ring', lit.index + lit[0].indexOf(ring), { severity: 'warn', evidence: clip(ring), expected: 'Create UI focus is an outline, never a ring: outline-2 outline-transparent focus-visible:outline-primary-base' })
     const removed = classes.find((c) => REMOVES.test(c))
     if (!removed) continue
     const replaced = classes.some((c) => /(?:^|:)(?:(?:group-|peer-)?(?:data-\[?)?|has-\[[^\]]*)focus(?:-visible|-within)?[\]:/=]/.test(c) && !REMOVES.test(c))
@@ -194,7 +201,8 @@ function main(argv) {
   assertReviewDir(root)
   const started = new Date().toISOString()
   const run = opts.run ?? `r-${started.slice(0, 10).replace(/-/g, '')}-${started.slice(11, 19).replace(/:/g, '')}-f1`
-  const header = { v: SCHEMA_VERSION, run, skill: SKILL, skill_version: SKILL_VERSION, adapter: det.adapter, started, git_head: readGitHead(root), dirty: null, files_scanned: 0, rules_checked: OWN_RULES, result: 'pass', exit: 0 }
+  const ownRules = det.adapter === 'createui' ? [...OWN_RULES, ...CREATEUI_RULES] : OWN_RULES
+  const header = { v: SCHEMA_VERSION, run, skill: SKILL, skill_version: SKILL_VERSION, adapter: det.adapter, started, git_head: readGitHead(root), dirty: null, files_scanned: 0, rules_checked: ownRules, result: 'pass', exit: 0 }
   const system = buildSystem(root, det, catalog)
   writeJson(root, 'system.json', system)
   const skip = (note) => {
@@ -218,7 +226,7 @@ function main(argv) {
     const text = fs.readFileSync(path.join(root, file), 'utf8')
     scanned++
     const own = analyzeFile({ file, text, base })
-    const meta = applyExceptions({ file, text, findings: own, ownRules: OWN_RULES, base: { ...base, ref: 'none' } })
+    const meta = applyExceptions({ file, text, findings: own, ownRules, base: { ...base, ref: 'none' } })
     findings.push(...own, ...meta)
   }
   header.files_scanned = scanned

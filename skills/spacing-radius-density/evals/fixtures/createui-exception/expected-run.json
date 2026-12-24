@@ -1,0 +1,14 @@
+{
+  "adapter": "createui",
+  "rules_checked": [
+    "spacing/arbitrary-value",
+    "radius/nested-mismatch",
+    "radius/nested-unverified",
+    "density/invalid-value",
+    "density/control-height",
+    "target/too-small"
+  ],
+  "files_scanned": 1,
+  "result": "fail",
+  "exit": 1
+}
